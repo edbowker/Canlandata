@@ -58688,5 +58688,242 @@
     "set_name": "Star Trek",
     "released_at": "2026-11-13",
     "image_url": "https://cards.scryfall.io/normal/front/d/8/d8593bf7-5248-4f4a-bf8b-9816d2f76c6b.jpg?1793187127"
+  },
+  "Rushblade Commander": {
+    "oracle_id": "14613521-a939-426e-9bd5-183186b51583",
+    "mana_cost": "{B}{R}",
+    "cmc": 2.0,
+    "type_line": "Creature — Azra Warrior",
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "set_name": "Battlebond",
+    "released_at": "2018-06-08",
+    "image_url": "https://cards.scryfall.io/normal/front/f/6/f654a0de-50aa-448d-9bad-0870b32a0a49.jpg?1783934850"
+  },
+  "Mirri, Weatherlight Duelist": {
+    "oracle_id": "60bc9cd2-2e03-4889-b1ef-fdab9a9a6d08",
+    "mana_cost": "{1}{G}{W}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Cat Warrior",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "set_name": "Commander 2017",
+    "released_at": "2017-08-25",
+    "image_url": "https://cards.scryfall.io/normal/front/7/f/7f7b6d78-4c18-4f96-9f0c-53a5c81aa6f9.jpg?1783935935"
+  },
+  "Shanna, Sisay's Legacy": {
+    "oracle_id": "546201d0-3fa5-44e4-a526-ab0945711e49",
+    "mana_cost": "{G}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Human Warrior",
+    "color_identity": [
+      "G",
+      "W"
+    ],
+    "set_name": "Dominaria",
+    "released_at": "2018-04-27",
+    "image_url": "https://cards.scryfall.io/normal/front/b/9/b90df81c-d738-46b3-8e96-9db0b3507ee0.jpg?1783934964"
+  },
+  "Brighthearth Banneret": {
+    "oracle_id": "04120095-74a5-4284-bfba-aeb0b509dc84",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Creature — Elemental Warrior",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Morningtide",
+    "released_at": "2008-02-01",
+    "image_url": "https://cards.scryfall.io/normal/front/c/b/cb44df5b-6c89-46ae-b068-5056b8c4c189.jpg?1783942787"
+  },
+  "Munitions Enthusiast": {
+    "oracle_id": "0013f005-2b49-48a4-8a74-9bbdadc88c9f",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Creature — Klingon Warrior",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/6/d/6d73bb1c-39e3-429c-b6bb-96dae2254708.jpg?1785981544"
+  },
+  "Kargan Warleader": {
+    "oracle_id": "63324e72-e580-456a-91be-766c9f07b7b3",
+    "mana_cost": "{1}{R}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Warrior",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "set_name": "Zendikar Rising",
+    "released_at": "2020-09-25",
+    "image_url": "https://cards.scryfall.io/normal/front/6/f/6f921dca-ce93-42d1-87b1-149973558467.jpg?1783929324"
+  },
+  "Suki, Kyoshi Captain": {
+    "oracle_id": "558513bb-a76d-434a-98fc-3707a5d8886a",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Warrior Ally",
+    "color_identity": [
+      "W"
+    ],
+    "set_name": "Avatar: The Last Airbender Eternal",
+    "released_at": "2025-11-21",
+    "image_url": "https://cards.scryfall.io/normal/front/9/7/97f713ae-c70a-401c-ad10-323f1d7b8f47.jpg?1783904832"
+  },
+  "Q Continuum": {
+    "oracle_id": "457cf958-8129-4bf6-b4d5-211eb8c58763",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "color_identity": [
+      "G"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/c/d/cd424080-e8ad-4a56-a820-20d8534fba31.jpg?1793447127"
+  },
+  "Imperial Hullbreachers": {
+    "oracle_id": "14c52244-4d09-49b9-b7c2-17ef1ffa2561",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Klingon Warrior",
+    "color_identity": [
+      "W"
+    ],
+    "set_name": "Star Trek Commander",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/9/0/90b3d401-5585-4a55-9388-fe5153e290e1.jpg?1793196862"
+  },
+  "The Duras Sisters": {
+    "oracle_id": "03973bad-1b3c-4488-a23e-232b192c95cc",
+    "mana_cost": "{B/R}{B/R}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Klingon Warrior",
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/7/e/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg?1792508321"
+  },
+  "Chief of the Edge": {
+    "oracle_id": "636a9364-54a6-4f67-ad96-731646e8bde7",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Warrior",
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "set_name": "Khans of Tarkir",
+    "released_at": "2014-09-26",
+    "image_url": "https://cards.scryfall.io/normal/front/2/8/28822a9a-97fa-4784-ad97-072fcfc7b9ed.jpg?1783939059"
+  },
+  "Blood-Chin Rager": {
+    "oracle_id": "a7036d08-6ee4-49b1-bbbf-c96a937afa15",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Warrior",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "Dragons of Tarkir",
+    "released_at": "2015-03-27",
+    "image_url": "https://cards.scryfall.io/normal/front/e/8/e8e93684-a587-4510-b48b-ecf27ff695f4.jpg?1783938600"
+  },
+  "Graveblade Marauder": {
+    "oracle_id": "33f29fcb-c9ea-4d81-afa2-5c9575b4d58e",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Warrior",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "Magic Origins",
+    "released_at": "2015-07-17",
+    "image_url": "https://cards.scryfall.io/normal/front/8/5/85880be1-65b2-432f-8788-79716e4c8066.jpg?1783938340"
+  },
+  "Goma Fada Vanguard": {
+    "oracle_id": "74027d31-6efb-471d-9499-cdb1cefc9eae",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Warrior",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Zendikar Rising",
+    "released_at": "2020-09-25",
+    "image_url": "https://cards.scryfall.io/normal/front/c/e/ce83962b-445a-4b44-ad8a-fada2c0a15b8.jpg?1783929359"
+  },
+  "Curzon Dax, Bound by Blood": {
+    "oracle_id": "035bee4c-6f79-4123-9b6c-feba190052e8",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Trill Warrior",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "set_name": "Star Trek Commander",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414"
+  },
+  "Burnout Bashtronaut": {
+    "oracle_id": "1b122fbb-c2e1-42d1-bfc5-fcacacdfa0bc",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Creature — Goblin Warrior",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Aetherdrift",
+    "released_at": "2025-02-14",
+    "image_url": "https://cards.scryfall.io/normal/front/4/d/4db66e7b-cb7a-4d86-a563-d570946aeb0d.jpg?1783907886"
+  },
+  "Gagh Slinger": {
+    "oracle_id": "b5697e53-eb2f-482b-8b4a-1dad165ac16f",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Klingon Warrior",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Star Trek Commander",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/f/a/fadaa56c-5d59-4c4c-bece-9c407cedd05b.jpg?1793197011"
+  },
+  "Nalia de'Arnise": {
+    "oracle_id": "1bf6248c-658c-4540-8bee-81af79d349be",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Rogue",
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "set_name": "Commander Legends: Battle for Baldur's Gate",
+    "released_at": "2022-06-10",
+    "image_url": "https://cards.scryfall.io/normal/front/b/e/bee97908-314a-4704-a8bd-962fcb4db947.jpg?1783922523"
+  },
+  "Haktos the Unscarred": {
+    "oracle_id": "932a86e5-9640-4ef5-8264-2ce97bde33e2",
+    "mana_cost": "{R}{R}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Human Warrior",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "set_name": "Theros Beyond Death",
+    "released_at": "2020-01-24",
+    "image_url": "https://cards.scryfall.io/normal/front/6/f/6fe5cbef-0f4e-4d05-9a94-4739e09d7a9c.jpg?1783931521"
   }
 }
