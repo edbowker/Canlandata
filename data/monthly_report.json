@@ -5882,13 +5882,13 @@
         "delta": 50.0
       },
       {
-        "card": "Wooded Foothills",
-        "prev_rate": 50.0,
-        "curr_rate": 87.5,
+        "card": "Savannah",
+        "prev_rate": 0.0,
+        "curr_rate": 37.5,
         "delta": 37.5
       },
       {
-        "card": "Ignoble Hierarch",
+        "card": "Nurturing Peatland",
         "prev_rate": 0.0,
         "curr_rate": 37.5,
         "delta": 37.5
@@ -5896,7 +5896,7 @@
     ],
     "falling": [
       {
-        "card": "Jace, the Mind Sculptor",
+        "card": "Toxic Deluge",
         "prev_rate": 50.0,
         "curr_rate": 0.0,
         "delta": -50.0
@@ -5908,7 +5908,7 @@
         "delta": -50.0
       },
       {
-        "card": "Toxic Deluge",
+        "card": "Jace, the Mind Sculptor",
         "prev_rate": 50.0,
         "curr_rate": 0.0,
         "delta": -50.0
@@ -5920,7 +5920,7 @@
         "delta": -37.5
       },
       {
-        "card": "Watery Grave",
+        "card": "Collective Brutality",
         "prev_rate": 50.0,
         "curr_rate": 12.5,
         "delta": -37.5
@@ -8815,27 +8815,27 @@
     "unique_delta": -26,
     "rising": [
       {
-        "card": "March of Otherworldly Light",
-        "prev_rate": 0.0,
-        "curr_rate": 50.0,
-        "delta": 50.0
-      },
-      {
         "card": "Plains",
         "prev_rate": 12.5,
         "curr_rate": 62.5,
         "delta": 50.0
       },
       {
-        "card": "Swords to Plowshares",
-        "prev_rate": 25.0,
-        "curr_rate": 62.5,
+        "card": "March of Otherworldly Light",
+        "prev_rate": 0.0,
+        "curr_rate": 50.0,
+        "delta": 50.0
+      },
+      {
+        "card": "Jace, the Mind Sculptor",
+        "prev_rate": 0.0,
+        "curr_rate": 37.5,
         "delta": 37.5
       },
       {
-        "card": "Strip Mine",
-        "prev_rate": 12.5,
-        "curr_rate": 50.0,
+        "card": "Swords to Plowshares",
+        "prev_rate": 25.0,
+        "curr_rate": 62.5,
         "delta": 37.5
       },
       {
@@ -8853,27 +8853,27 @@
         "delta": -37.5
       },
       {
-        "card": "Dig Through Time",
+        "card": "Lightning Bolt",
+        "prev_rate": 62.5,
+        "curr_rate": 37.5,
+        "delta": -25.0
+      },
+      {
+        "card": "Sea Gate Stormcaller",
         "prev_rate": 25.0,
         "curr_rate": 0.0,
         "delta": -25.0
       },
       {
-        "card": "Oko, Thief of Crowns",
+        "card": "Spirebluff Canal",
+        "prev_rate": 25.0,
+        "curr_rate": 0.0,
+        "delta": -25.0
+      },
+      {
+        "card": "Laelia, the Blade Reforged",
         "prev_rate": 37.5,
         "curr_rate": 12.5,
-        "delta": -25.0
-      },
-      {
-        "card": "Berserk",
-        "prev_rate": 25.0,
-        "curr_rate": 0.0,
-        "delta": -25.0
-      },
-      {
-        "card": "Najeela, the Blade-Blossom",
-        "prev_rate": 25.0,
-        "curr_rate": 0.0,
         "delta": -25.0
       }
     ],
@@ -10270,15 +10270,15 @@
         "delta": 50.0
       },
       {
-        "card": "Unlicensed Hearse",
+        "card": "Abrade",
         "prev_rate": 0.0,
         "curr_rate": 50.0,
         "delta": 50.0
       },
       {
-        "card": "Fury",
-        "prev_rate": 12.5,
-        "curr_rate": 62.5,
+        "card": "Unlicensed Hearse",
+        "prev_rate": 0.0,
+        "curr_rate": 50.0,
         "delta": 50.0
       },
       {
@@ -10290,27 +10290,27 @@
     ],
     "falling": [
       {
-        "card": "Misty Rainforest",
-        "prev_rate": 87.5,
-        "curr_rate": 50.0,
-        "delta": -37.5
-      },
-      {
-        "card": "Opt",
-        "prev_rate": 50.0,
-        "curr_rate": 12.5,
-        "delta": -37.5
-      },
-      {
         "card": "Ponder",
         "prev_rate": 50.0,
         "curr_rate": 12.5,
         "delta": -37.5
       },
       {
-        "card": "Life from the Loam",
-        "prev_rate": 37.5,
-        "curr_rate": 0.0,
+        "card": "Strip Mine",
+        "prev_rate": 50.0,
+        "curr_rate": 12.5,
+        "delta": -37.5
+      },
+      {
+        "card": "Consider",
+        "prev_rate": 50.0,
+        "curr_rate": 12.5,
+        "delta": -37.5
+      },
+      {
+        "card": "Opt",
+        "prev_rate": 50.0,
+        "curr_rate": 12.5,
         "delta": -37.5
       },
       {
@@ -11277,13 +11277,19 @@
     ],
     "falling": [
       {
-        "card": "Swamp",
+        "card": "Seasoned Pyromancer",
         "prev_rate": 50.0,
         "curr_rate": 0.0,
         "delta": -50.0
       },
       {
-        "card": "Seasoned Pyromancer",
+        "card": "Unlicensed Hearse",
+        "prev_rate": 50.0,
+        "curr_rate": 0.0,
+        "delta": -50.0
+      },
+      {
+        "card": "Swamp",
         "prev_rate": 50.0,
         "curr_rate": 0.0,
         "delta": -50.0
@@ -11296,12 +11302,6 @@
       },
       {
         "card": "Urza's Saga",
-        "prev_rate": 50.0,
-        "curr_rate": 0.0,
-        "delta": -50.0
-      },
-      {
-        "card": "Unlicensed Hearse",
         "prev_rate": 50.0,
         "curr_rate": 0.0,
         "delta": -50.0
@@ -11458,13 +11458,13 @@
         "delta": 37.5
       },
       {
-        "card": "Chrome Mox",
+        "card": "Teferi, Time Raveler",
         "prev_rate": 0.0,
         "curr_rate": 37.5,
         "delta": 37.5
       },
       {
-        "card": "Mox Diamond",
+        "card": "Ancient Tomb",
         "prev_rate": 0.0,
         "curr_rate": 37.5,
         "delta": 37.5
@@ -11490,13 +11490,13 @@
         "delta": -81.2
       },
       {
-        "card": "Forked Bolt",
+        "card": "Laelia, the Blade Reforged",
         "prev_rate": 100.0,
         "curr_rate": 31.2,
         "delta": -68.8
       },
       {
-        "card": "Laelia, the Blade Reforged",
+        "card": "Forked Bolt",
         "prev_rate": 100.0,
         "curr_rate": 31.2,
         "delta": -68.8
@@ -14070,12 +14070,6 @@
         "delta": 47.8
       },
       {
-        "card": "Tundra",
-        "prev_rate": 16.7,
-        "curr_rate": 60.0,
-        "delta": 43.3
-      },
-      {
         "card": "Teferi, Time Raveler",
         "prev_rate": 16.7,
         "curr_rate": 60.0,
@@ -14083,6 +14077,12 @@
       },
       {
         "card": "Mox Ruby",
+        "prev_rate": 16.7,
+        "curr_rate": 60.0,
+        "delta": 43.3
+      },
+      {
+        "card": "Tundra",
         "prev_rate": 16.7,
         "curr_rate": 60.0,
         "delta": 43.3
@@ -14108,13 +14108,13 @@
         "delta": -23.3
       },
       {
-        "card": "Lion Sash",
+        "card": "Mana Confluence",
         "prev_rate": 22.2,
         "curr_rate": 0.0,
         "delta": -22.2
       },
       {
-        "card": "Eternal Witness",
+        "card": "Skyclave Apparition",
         "prev_rate": 22.2,
         "curr_rate": 0.0,
         "delta": -22.2
@@ -14847,7 +14847,7 @@
         "delta": 17.9
       },
       {
-        "card": "Sevinne's Reclamation",
+        "card": "City of Brass",
         "prev_rate": 0.0,
         "curr_rate": 17.9,
         "delta": 17.9
@@ -17819,15 +17819,15 @@
         "delta": 29.1
       },
       {
-        "card": "Seachrome Coast",
-        "prev_rate": 16.7,
-        "curr_rate": 41.7,
+        "card": "Spell Snare",
+        "prev_rate": 25.0,
+        "curr_rate": 50.0,
         "delta": 25.0
       },
       {
-        "card": "Path to Exile",
-        "prev_rate": 33.3,
-        "curr_rate": 58.3,
+        "card": "Seachrome Coast",
+        "prev_rate": 16.7,
+        "curr_rate": 41.7,
         "delta": 25.0
       }
     ],
@@ -18656,13 +18656,13 @@
         "delta": 26.6
       },
       {
-        "card": "Blood Crypt",
+        "card": "Demonic Tutor",
         "prev_rate": 0.0,
         "curr_rate": 26.3,
         "delta": 26.3
       },
       {
-        "card": "Demonic Tutor",
+        "card": "Blood Crypt",
         "prev_rate": 0.0,
         "curr_rate": 26.3,
         "delta": 26.3
@@ -18682,13 +18682,13 @@
         "delta": -33.1
       },
       {
-        "card": "Spell Snare",
+        "card": "Remand",
         "prev_rate": 50.0,
         "curr_rate": 21.1,
         "delta": -28.9
       },
       {
-        "card": "Remand",
+        "card": "Spell Snare",
         "prev_rate": 50.0,
         "curr_rate": 21.1,
         "delta": -28.9
@@ -19654,13 +19654,13 @@
         "delta": 29.9
       },
       {
-        "card": "Rishadan Port",
+        "card": "Mana Crypt",
         "prev_rate": 5.3,
         "curr_rate": 33.3,
         "delta": 28.0
       },
       {
-        "card": "Mana Crypt",
+        "card": "Rishadan Port",
         "prev_rate": 5.3,
         "curr_rate": 33.3,
         "delta": 28.0
@@ -21323,13 +21323,13 @@
         "delta": -20.0
       },
       {
-        "card": "Stoneforge Mystic",
+        "card": "Containment Priest",
         "prev_rate": 20.0,
         "curr_rate": 2.1,
         "delta": -17.9
       },
       {
-        "card": "Containment Priest",
+        "card": "Stoneforge Mystic",
         "prev_rate": 20.0,
         "curr_rate": 2.1,
         "delta": -17.9
@@ -21341,7 +21341,7 @@
         "delta": -17.1
       },
       {
-        "card": "Fight as One",
+        "card": "Dryad Militant",
         "prev_rate": 16.0,
         "curr_rate": 0.0,
         "delta": -16.0
@@ -26000,13 +26000,13 @@
         "delta": -22.5
       },
       {
-        "card": "Minsc & Boo, Timeless Heroes",
+        "card": "Wrenn and Six",
         "prev_rate": 41.5,
         "curr_rate": 20.9,
         "delta": -20.6
       },
       {
-        "card": "Wrenn and Six",
+        "card": "Minsc & Boo, Timeless Heroes",
         "prev_rate": 41.5,
         "curr_rate": 20.9,
         "delta": -20.6
@@ -29727,9 +29727,9 @@
         "delta": 18.7
       },
       {
-        "card": "Fury",
-        "prev_rate": 44.4,
-        "curr_rate": 62.0,
+        "card": "Misty Rainforest",
+        "prev_rate": 70.4,
+        "curr_rate": 88.0,
         "delta": 17.6
       }
     ],
@@ -31130,7 +31130,7 @@
         "delta": -15.9
       },
       {
-        "card": "Hallowed Fountain",
+        "card": "Comet, Stellar Pup",
         "prev_rate": 36.0,
         "curr_rate": 20.3,
         "delta": -15.7
@@ -36803,13 +36803,13 @@
         "delta": 23.9
       },
       {
-        "card": "Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",
+        "card": "Brainsurge",
         "prev_rate": 0.0,
         "curr_rate": 21.6,
         "delta": 21.6
       },
       {
-        "card": "Brainsurge",
+        "card": "Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",
         "prev_rate": 0.0,
         "curr_rate": 21.6,
         "delta": 21.6
@@ -50744,7 +50744,7 @@
         "delta": 15.9
       },
       {
-        "card": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+        "card": "March of Otherworldly Light",
         "prev_rate": 20.4,
         "curr_rate": 33.9,
         "delta": 13.5
@@ -57960,13 +57960,13 @@
         "delta": 11.9
       },
       {
-        "card": "Voice of Victory",
+        "card": "The Wandering Emperor",
         "prev_rate": 7.5,
         "curr_rate": 19.2,
         "delta": 11.7
       },
       {
-        "card": "The Wandering Emperor",
+        "card": "Voice of Victory",
         "prev_rate": 7.5,
         "curr_rate": 19.2,
         "delta": 11.7
@@ -67372,13 +67372,13 @@
         "delta": -10.3
       },
       {
-        "card": "Urza's Bauble",
+        "card": "Demonic Tutor",
         "prev_rate": 14.0,
         "curr_rate": 4.3,
         "delta": -9.7
       },
       {
-        "card": "Demonic Tutor",
+        "card": "Urza's Bauble",
         "prev_rate": 14.0,
         "curr_rate": 4.3,
         "delta": -9.7
@@ -85650,13 +85650,13 @@
         "delta": 15.4
       },
       {
-        "card": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+        "card": "Stoneforge Mystic",
         "prev_rate": 14.6,
         "curr_rate": 28.6,
         "delta": 14.0
       },
       {
-        "card": "Stoneforge Mystic",
+        "card": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
         "prev_rate": 14.6,
         "curr_rate": 28.6,
         "delta": 14.0
@@ -89619,18 +89619,18 @@
   },
   "2026-11": {
     "month": "2026-11",
-    "event_count": 85,
-    "event_delta": 1,
-    "deck_count": 158,
-    "deck_delta": 15,
-    "unique_cards": 1741,
-    "unique_delta": 214,
+    "event_count": 90,
+    "event_delta": 6,
+    "deck_count": 179,
+    "deck_delta": 36,
+    "unique_cards": 1813,
+    "unique_delta": 286,
     "rising": [
       {
         "card": "Windswept Heath",
         "prev_rate": 65.7,
-        "curr_rate": 81.0,
-        "delta": 15.3
+        "curr_rate": 80.4,
+        "delta": 14.7
       },
       {
         "card": "Plains",
@@ -89639,60 +89639,60 @@
         "delta": 11.8
       },
       {
-        "card": "Samut, Hazoret's Champion",
-        "prev_rate": 4.2,
-        "curr_rate": 15.8,
-        "delta": 11.6
+        "card": "Starting Town",
+        "prev_rate": 7.7,
+        "curr_rate": 18.4,
+        "delta": 10.7
+      },
+      {
+        "card": "Scrubland",
+        "prev_rate": 16.1,
+        "curr_rate": 26.8,
+        "delta": 10.7
       },
       {
         "card": "Plateau",
         "prev_rate": 18.2,
-        "curr_rate": 29.7,
-        "delta": 11.5
-      },
-      {
-        "card": "Karakas",
-        "prev_rate": 64.3,
-        "curr_rate": 74.7,
-        "delta": 10.4
+        "curr_rate": 28.5,
+        "delta": 10.3
       }
     ],
     "falling": [
       {
-        "card": "Flame Slash",
-        "prev_rate": 28.0,
-        "curr_rate": 15.2,
-        "delta": -12.8
-      },
-      {
         "card": "Otawara, Soaring City",
         "prev_rate": 47.6,
-        "curr_rate": 35.4,
-        "delta": -12.2
+        "curr_rate": 35.8,
+        "delta": -11.8
       },
       {
-        "card": "Spell Snare",
-        "prev_rate": 29.4,
-        "curr_rate": 17.7,
-        "delta": -11.7
+        "card": "Flame Slash",
+        "prev_rate": 28.0,
+        "curr_rate": 16.2,
+        "delta": -11.8
+      },
+      {
+        "card": "Mana Leak",
+        "prev_rate": 37.1,
+        "curr_rate": 26.8,
+        "delta": -10.3
+      },
+      {
+        "card": "Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",
+        "prev_rate": 25.9,
+        "curr_rate": 15.6,
+        "delta": -10.3
       },
       {
         "card": "Unholy Heat",
         "prev_rate": 27.3,
-        "curr_rate": 15.8,
-        "delta": -11.5
-      },
-      {
-        "card": "Lose Focus",
-        "prev_rate": 32.2,
-        "curr_rate": 20.9,
-        "delta": -11.3
+        "curr_rate": 17.3,
+        "delta": -10.0
       }
     ],
     "debuts": [
       {
         "card": "Salt Vampire",
-        "deck_count": 7,
+        "deck_count": 9,
         "decks": [
           {
             "label": "CoolBeens – Mono Black Midrange",
@@ -89721,12 +89721,20 @@
           {
             "label": "Bailite – Abzan Delirium",
             "id": "vP37dX_LX0-zpnTIAKMEpg"
+          },
+          {
+            "label": "Timo – Golgari Midrange",
+            "id": "3OEpwkCAsEi8s2s8DOPnrA"
+          },
+          {
+            "label": "Ember – Rakdos Aggro",
+            "id": "NSwpoC8TZkyMkujpumnsQg"
           }
         ]
       },
       {
         "card": "Nog, Ambitious Cadet",
-        "deck_count": 6,
+        "deck_count": 7,
         "decks": [
           {
             "label": "UntitledUserName – Czech Lands Midrange",
@@ -89751,6 +89759,10 @@
           {
             "label": "Smiley – Golgari Lands",
             "id": "4jvJUAKrg0-NznrbgTmBiQ"
+          },
+          {
+            "label": "Timo – Golgari Midrange",
+            "id": "3OEpwkCAsEi8s2s8DOPnrA"
           }
         ]
       },
@@ -89797,6 +89809,48 @@
           {
             "label": "cymbalman – Jeskai Welder Combo",
             "id": "Wo-1VHrXKE-ZuwoUYARghw"
+          }
+        ]
+      },
+      {
+        "card": "Captain James T. Kirk",
+        "deck_count": 2,
+        "decks": [
+          {
+            "label": "Jason J. – Mono Red Tokens",
+            "id": "Mg1jQw2NGkWYXCEMgc1p_w"
+          },
+          {
+            "label": "Hayden T. – Rakdos Discard",
+            "id": "-VdcQWnbNUCw6VNxx1VuLQ"
+          }
+        ]
+      },
+      {
+        "card": "Tomik, Izzet Sparkmage",
+        "deck_count": 2,
+        "decks": [
+          {
+            "label": "Jason J. – Mono Red Tokens",
+            "id": "Mg1jQw2NGkWYXCEMgc1p_w"
+          },
+          {
+            "label": "Desmond – Red Deck Wins",
+            "id": "_rfo_JjeIE6DaztTi12XZA"
+          }
+        ]
+      },
+      {
+        "card": "Bilbo's Gambit",
+        "deck_count": 2,
+        "decks": [
+          {
+            "label": "Dean – Mono White Aggro",
+            "id": "8bPSsb1rJky9Y1JlqcLvBA"
+          },
+          {
+            "label": "Ky Price – Sans Black Midrange",
+            "id": "y5ZaHdJc70CMA2hoc_vX3g"
           }
         ]
       },
@@ -89867,6 +89921,20 @@
           {
             "label": "Eggregent – Naya Winota",
             "id": "FDpZbYe6bEa-_dQTnAtB7w"
+          }
+        ]
+      },
+      {
+        "card": "Spock, Always Your Friend",
+        "deck_count": 2,
+        "decks": [
+          {
+            "label": "dr_arsone – Blue Moon",
+            "id": "nz_1y9rz3U6FLX9kHXFN3g"
+          },
+          {
+            "label": "Grga – Temur Time-Shift",
+            "id": "qk-JSSGtLkygJ-8-XI5XKA"
           }
         ]
       },
@@ -90071,27 +90139,7 @@
         ]
       },
       {
-        "card": "Captain James T. Kirk",
-        "deck_count": 1,
-        "decks": [
-          {
-            "label": "Jason J. – Mono Red Tokens",
-            "id": "Mg1jQw2NGkWYXCEMgc1p_w"
-          }
-        ]
-      },
-      {
         "card": "Goblin-town Flunkies",
-        "deck_count": 1,
-        "decks": [
-          {
-            "label": "Jason J. – Mono Red Tokens",
-            "id": "Mg1jQw2NGkWYXCEMgc1p_w"
-          }
-        ]
-      },
-      {
-        "card": "Tomik, Izzet Sparkmage",
         "deck_count": 1,
         "decks": [
           {
@@ -90142,16 +90190,6 @@
       },
       {
         "card": "Shining Shoal",
-        "deck_count": 1,
-        "decks": [
-          {
-            "label": "Dean – Mono White Aggro",
-            "id": "8bPSsb1rJky9Y1JlqcLvBA"
-          }
-        ]
-      },
-      {
-        "card": "Bilbo's Gambit",
         "deck_count": 1,
         "decks": [
           {
@@ -90939,6 +90977,106 @@
             "id": "-k8sjK0l-kOppPI4ljPT2g"
           }
         ]
+      },
+      {
+        "card": "Shivan Gorge",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Desmond – Red Deck Wins",
+            "id": "_rfo_JjeIE6DaztTi12XZA"
+          }
+        ]
+      },
+      {
+        "card": "Jokulhaups",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Simon S. – Boros Tokens Control",
+            "id": "VmNRrQiVpkatwspma8n2ig"
+          }
+        ]
+      },
+      {
+        "card": "Fumigate",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Simon S. – Boros Tokens Control",
+            "id": "VmNRrQiVpkatwspma8n2ig"
+          }
+        ]
+      },
+      {
+        "card": "Elspeth Tirel",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Simon S. – Boros Tokens Control",
+            "id": "VmNRrQiVpkatwspma8n2ig"
+          }
+        ]
+      },
+      {
+        "card": "Kasmina, Enigma Sage",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "UntitledUserName – Sans Red Rector Omnitell",
+            "id": "eANtohUheUyEZN4pv9QDcQ"
+          }
+        ]
+      },
+      {
+        "card": "Jace's Machinations",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "UntitledUserName – Sans Red Rector Omnitell",
+            "id": "eANtohUheUyEZN4pv9QDcQ"
+          }
+        ]
+      },
+      {
+        "card": "Genesis Device",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Grga – Temur Time-Shift",
+            "id": "qk-JSSGtLkygJ-8-XI5XKA"
+          }
+        ]
+      },
+      {
+        "card": "Heir of Falkenrath // Heir to the Night",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Hayden T. – Rakdos Discard",
+            "id": "-VdcQWnbNUCw6VNxx1VuLQ"
+          }
+        ]
+      },
+      {
+        "card": "Bloodthorn Flail",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Hayden T. – Rakdos Discard",
+            "id": "-VdcQWnbNUCw6VNxx1VuLQ"
+          }
+        ]
+      },
+      {
+        "card": "Proft, Sinister Mastermind",
+        "deck_count": 1,
+        "decks": [
+          {
+            "label": "Hayden T. – Rakdos Discard",
+            "id": "-VdcQWnbNUCw6VNxx1VuLQ"
+          }
+        ]
       }
     ],
     "winners": [
@@ -90979,6 +91117,15 @@
         "event_size": 8
       },
       {
+        "winner_name": "Halfdan",
+        "placement": "1st",
+        "deck_name": "BUG Lands Control",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "uSox2SR_vECBxTQ-5j15lA",
+        "event_size": 8
+      },
+      {
         "winner_name": "Idiotic Avocado",
         "placement": "1st",
         "deck_name": "Bant Naduwalk Lands",
@@ -91003,6 +91150,15 @@
         "event_name": "Endstep Async",
         "date": "2026/11/30",
         "id": "ycYNh8ui5U-s5zBAfXRqOg",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Ky Price",
+        "placement": "1st",
+        "deck_name": "Sans Black Midrange",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "y5ZaHdJc70CMA2hoc_vX3g",
         "event_size": 8
       },
       {
@@ -91528,6 +91684,15 @@
         "event_size": 1
       },
       {
+        "winner_name": "Ember",
+        "placement": "1st",
+        "deck_name": "Rakdos Aggro",
+        "event_name": "Nottingham Weekly",
+        "date": "2026/11/29",
+        "id": "NSwpoC8TZkyMkujpumnsQg",
+        "event_size": 1
+      },
+      {
         "winner_name": "Trent M.",
         "placement": "1st",
         "deck_name": "Lotus Breach",
@@ -91552,6 +91717,15 @@
         "event_name": "Portland Game Store Weekly",
         "date": "2026/11/30",
         "id": "4jvJUAKrg0-NznrbgTmBiQ",
+        "event_size": 1
+      },
+      {
+        "winner_name": "dr_arsone",
+        "placement": "1st",
+        "deck_name": "Blue Moon",
+        "event_name": "Dragon's Lair Weekly",
+        "date": "2026/11/30",
+        "id": "nz_1y9rz3U6FLX9kHXFN3g",
         "event_size": 1
       },
       {
@@ -91861,13 +92035,40 @@
         "event_size": 2
       },
       {
+        "winner_name": "Simon S.",
+        "placement": "1st/2nd",
+        "deck_name": "Boros Tokens Control",
+        "event_name": "Geekery Weekly",
+        "date": "2026/11/28",
+        "id": "VmNRrQiVpkatwspma8n2ig",
+        "event_size": 2
+      },
+      {
+        "winner_name": "Hayden T.",
+        "placement": "1st/2nd",
+        "deck_name": "Rakdos Discard",
+        "event_name": "Geekery Weekly",
+        "date": "2026/11/28",
+        "id": "-VdcQWnbNUCw6VNxx1VuLQ",
+        "event_size": 2
+      },
+      {
         "winner_name": "Travis",
         "placement": "1st/2nd",
         "deck_name": "GW Maverick",
         "event_name": "West Coast Hobbies Biweekly",
         "date": "2026/11/30",
         "id": "-k8sjK0l-kOppPI4ljPT2g",
-        "event_size": 1
+        "event_size": 2
+      },
+      {
+        "winner_name": "Grga",
+        "placement": "1st/2nd",
+        "deck_name": "Temur Time-Shift",
+        "event_name": "West Coast Hobbies Biweekly",
+        "date": "2026/11/30",
+        "id": "qk-JSSGtLkygJ-8-XI5XKA",
+        "event_size": 2
       },
       {
         "winner_name": "PositiveVibesOnly",
@@ -92122,6 +92323,69 @@
         "event_size": 8
       },
       {
+        "winner_name": "Hjelp",
+        "placement": "5th-8th",
+        "deck_name": "Sans Red Nadu",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "jcpepamOHkWEzfscJKGaBQ",
+        "event_size": 8
+      },
+      {
+        "winner_name": "UntitledUserName",
+        "placement": "5th-8th",
+        "deck_name": "Sans Red Rector Omnitell",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "eANtohUheUyEZN4pv9QDcQ",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Sophie",
+        "placement": "3rd/4th",
+        "deck_name": "Sans Red Nadu",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "MvknB07aS0OaRxx7ZtlFvA",
+        "event_size": 8
+      },
+      {
+        "winner_name": "YSElectro",
+        "placement": "3rd/4th",
+        "deck_name": "Blue Moon",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "hDp1MkmatEaU1XCaZXkCdw",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Remi",
+        "placement": "2nd",
+        "deck_name": "Paradox Academy",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "00Ibsr9oGUSzysIsdALoSQ",
+        "event_size": 8
+      },
+      {
+        "winner_name": "rozie_snow",
+        "placement": "5th-8th",
+        "deck_name": "Bant Naduwalk",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "Q0cKn6LhaU26x3CH2QmrKw",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Sneezium",
+        "placement": "5th-8th",
+        "deck_name": "GW Monsters",
+        "event_name": "Cockatrice Async - November",
+        "date": "2026/11/17",
+        "id": "qXegMCPipEiimwDpreOAGw",
+        "event_size": 8
+      },
+      {
         "winner_name": "Joking101",
         "placement": "2nd",
         "deck_name": "Car Storm",
@@ -92311,6 +92575,69 @@
         "event_size": 8
       },
       {
+        "winner_name": "Desmond",
+        "placement": "2nd",
+        "deck_name": "Red Deck Wins",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "_rfo_JjeIE6DaztTi12XZA",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Cwuisse",
+        "placement": "3rd",
+        "deck_name": "Esper Midrange",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "T3bphvzopECwOVH3e8Y-kQ",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Liam",
+        "placement": "7th",
+        "deck_name": "Jeskai Control",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "dyaDpsFpLkWa6bj0fHd1VA",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Timo",
+        "placement": "6th",
+        "deck_name": "Golgari Midrange",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "3OEpwkCAsEi8s2s8DOPnrA",
+        "event_size": 8
+      },
+      {
+        "winner_name": "Vell",
+        "placement": "4th",
+        "deck_name": "Sans Red Naduwalk Lands",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "Qjc93TcKRUmLHmCT6S975g",
+        "event_size": 8
+      },
+      {
+        "winner_name": "SuliX",
+        "placement": "8th",
+        "deck_name": "Bant Time Vault",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "fmQUJhLWcEmGS7vjGix-RA",
+        "event_size": 8
+      },
+      {
+        "winner_name": "AshInTheTrash",
+        "placement": "5th",
+        "deck_name": "Lotus Breach",
+        "event_name": "Ottawa Year End 2026",
+        "date": "2026/11/30",
+        "id": "4isvXchi0U2JmKY-bYEzOQ",
+        "event_size": 8
+      },
+      {
         "winner_name": "Diego L.",
         "placement": "1st-3rd",
         "deck_name": "Jeskai Slushie",
@@ -92363,6 +92690,127 @@
         "date": "2026/11/21",
         "id": "vnu1R_fA40mOJpjcBFUNZg",
         "event_size": 3
+      }
+    ]
+  },
+  "2026-12": {
+    "month": "2026-12",
+    "event_count": 4,
+    "event_delta": -86,
+    "deck_count": 5,
+    "deck_delta": -174,
+    "unique_cards": 374,
+    "unique_delta": -1439,
+    "rising": [
+      {
+        "card": "Flame Slash",
+        "prev_rate": 16.2,
+        "curr_rate": 60.0,
+        "delta": 43.8
+      },
+      {
+        "card": "Mental Misstep",
+        "prev_rate": 45.8,
+        "curr_rate": 80.0,
+        "delta": 34.2
+      },
+      {
+        "card": "Riverpyre Verge",
+        "prev_rate": 6.1,
+        "curr_rate": 40.0,
+        "delta": 33.9
+      },
+      {
+        "card": "Wrenn and Six",
+        "prev_rate": 7.8,
+        "curr_rate": 40.0,
+        "delta": 32.2
+      },
+      {
+        "card": "The Theorist, Jace Beleren",
+        "prev_rate": 8.9,
+        "curr_rate": 40.0,
+        "delta": 31.1
+      }
+    ],
+    "falling": [
+      {
+        "card": "Marsh Flats",
+        "prev_rate": 79.3,
+        "curr_rate": 40.0,
+        "delta": -39.3
+      },
+      {
+        "card": "Mox Emerald",
+        "prev_rate": 29.1,
+        "curr_rate": 0.0,
+        "delta": -29.1
+      },
+      {
+        "card": "Plains",
+        "prev_rate": 47.5,
+        "curr_rate": 20.0,
+        "delta": -27.5
+      },
+      {
+        "card": "Underground Sea",
+        "prev_rate": 26.3,
+        "curr_rate": 0.0,
+        "delta": -26.3
+      },
+      {
+        "card": "Badlands",
+        "prev_rate": 23.5,
+        "curr_rate": 0.0,
+        "delta": -23.5
+      }
+    ],
+    "debuts": [],
+    "winners": [
+      {
+        "winner_name": "Bogs106",
+        "placement": "1st",
+        "deck_name": "Blue Moon",
+        "event_name": "Nerdvana Weekly",
+        "date": "2026/12/01",
+        "id": "fLU5ATeYZ06U9nF7FLoPbg",
+        "event_size": 1
+      },
+      {
+        "winner_name": "Kyle R.",
+        "placement": "1st",
+        "deck_name": "Orzhov Death and Taxes",
+        "event_name": "Friar Tuck's Weekly",
+        "date": "2026/12/01",
+        "id": "6-w2jNB_dk6oybzun1fBjg",
+        "event_size": 1
+      },
+      {
+        "winner_name": "ribble",
+        "placement": "1st",
+        "deck_name": "Gruul Monsters",
+        "event_name": "Misty Mountain Games Weekly",
+        "date": "2026/12/02",
+        "id": "r4CWk0a2_0uj0sOl5GkTzA",
+        "event_size": 1
+      },
+      {
+        "winner_name": "yofl",
+        "placement": "1st/2nd",
+        "deck_name": "Sans Black Elastiwalk Oath Control",
+        "event_name": "Game Underground Weekly",
+        "date": "2026/12/02",
+        "id": "lZtupQuAGUG0ou1zphWTXQ",
+        "event_size": 2
+      },
+      {
+        "winner_name": "raven534",
+        "placement": "1st/2nd",
+        "deck_name": "Paradox Academy",
+        "event_name": "Game Underground Weekly",
+        "date": "2026/12/02",
+        "id": "BC9BhbYp2USTJcXsLxlJ6A",
+        "event_size": 2
       }
     ]
   }

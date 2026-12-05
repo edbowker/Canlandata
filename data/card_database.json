@@ -58925,5 +58925,139 @@
     "set_name": "Theros Beyond Death",
     "released_at": "2020-01-24",
     "image_url": "https://cards.scryfall.io/normal/front/6/f/6fe5cbef-0f4e-4d05-9a94-4739e09d7a9c.jpg?1783931521"
+  },
+  "Shivan Gorge": {
+    "oracle_id": "e90a1381-c9c1-4f57-928c-5d19dc065274",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Urza's Saga",
+    "released_at": "1998-10-12",
+    "image_url": "https://cards.scryfall.io/normal/front/1/5/1531eb8c-af8a-45c6-9058-3337c44e609f.jpg?1783946297"
+  },
+  "Heir of Falkenrath // Heir to the Night": {
+    "oracle_id": "d5b9c62d-fe98-4cbc-b4b6-012702bf6657",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Vampire // Creature — Vampire Berserker",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "Shadows over Innistrad",
+    "released_at": "2016-04-08",
+    "image_url": "https://cards.scryfall.io/normal/front/c/f/cf2ad186-4d85-4628-ae84-3c58c88d34cb.jpg?1783937783"
+  },
+  "Fumigate": {
+    "oracle_id": "b17ea905-0696-4e58-b564-557e87236e27",
+    "mana_cost": "{3}{W}{W}",
+    "cmc": 5.0,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "W"
+    ],
+    "set_name": "Kaladesh",
+    "released_at": "2016-09-30",
+    "image_url": "https://cards.scryfall.io/normal/front/f/0/f00f27a7-9e92-4fbf-baa8-f47a5eee48a6.jpg?1783937233"
+  },
+  "Jace's Machinations": {
+    "oracle_id": "89bd056d-8f5b-4d0e-b80a-58a984e21100",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "color_identity": [
+      "U"
+    ],
+    "set_name": "Reality Fracture",
+    "released_at": "2026-10-02",
+    "image_url": "https://cards.scryfall.io/normal/front/2/8/282588b9-3656-453b-aa25-2419e078ddc1.jpg?1788878150"
+  },
+  "Spock, Always Your Friend": {
+    "oracle_id": "bdfe5809-17d4-4239-a9ee-6accdef99035",
+    "mana_cost": "{U}{R}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Vulcan Human Scientist",
+    "color_identity": [
+      "R",
+      "U"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/1/b/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg?1792508391"
+  },
+  "Proft, Sinister Mastermind": {
+    "oracle_id": "a350856c-87f2-4605-999f-4e26aa362a55",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Rogue",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "Reality Fracture",
+    "released_at": "2026-10-02",
+    "image_url": "https://cards.scryfall.io/normal/front/d/3/d36b0e06-cb82-4c48-bf35-e76f109116f6.jpg?1789127196"
+  },
+  "Elspeth Tirel": {
+    "oracle_id": "5f815e69-fdd6-4186-9317-25f5c7e0b08e",
+    "mana_cost": "{3}{W}{W}",
+    "cmc": 5.0,
+    "type_line": "Legendary Planeswalker — Elspeth",
+    "color_identity": [
+      "W"
+    ],
+    "set_name": "Scars of Mirrodin",
+    "released_at": "2010-10-01",
+    "image_url": "https://cards.scryfall.io/normal/front/e/b/ebe9116e-7b04-4f2a-aa67-89a42c6e1801.jpg?1783941746"
+  },
+  "Kasmina, Enigma Sage": {
+    "oracle_id": "06425cb9-d157-4155-a727-78656df12458",
+    "mana_cost": "{1}{G}{U}",
+    "cmc": 3.0,
+    "type_line": "Legendary Planeswalker — Kasmina",
+    "color_identity": [
+      "G",
+      "U"
+    ],
+    "set_name": "Strixhaven: School of Mages",
+    "released_at": "2021-04-23",
+    "image_url": "https://cards.scryfall.io/normal/front/1/7/178bf300-38cf-4ab2-9e66-6fcaa112b649.jpg?1783927310"
+  },
+  "Genesis Device": {
+    "oracle_id": "bb86849c-fdec-4ca5-a8c0-ed682d921759",
+    "mana_cost": "{2}{G}",
+    "cmc": 3.0,
+    "type_line": "Legendary Artifact",
+    "color_identity": [
+      "G"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/6/a/6a5b94ba-ac1f-478e-981f-7dfc31ad02f9.jpg?1793188016"
+  },
+  "Bloodthorn Flail": {
+    "oracle_id": "01ab7724-1967-4da6-aebd-3729983d6a0e",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Artifact — Equipment",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "The Lost Caverns of Ixalan",
+    "released_at": "2023-11-17",
+    "image_url": "https://cards.scryfall.io/normal/front/d/b/db38babd-57e8-4e59-9701-11a0682baa77.jpg?1783913782"
+  },
+  "Jokulhaups": {
+    "oracle_id": "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+    "mana_cost": "{4}{R}{R}",
+    "cmc": 6.0,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "R"
+    ],
+    "set_name": "Ice Age",
+    "released_at": "1995-06-03",
+    "image_url": "https://cards.scryfall.io/normal/front/3/b/3bf0d325-5928-4593-8faa-64ffa414cb48.jpg?1783947488"
   }
 }
