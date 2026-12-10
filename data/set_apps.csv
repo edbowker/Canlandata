@@ -46645,277 +46645,583 @@ mm-yy,card_name,set,plays
 2026-11,Scourge of the Skyclaves,Zendikar Rising,1
 2026-11,Skyclave Apparition,Zendikar Rising,10
 2026-11,Skyclave Shade,Zendikar Rising,1
-2026-12,Portable Hole,Adventures in the Forgotten Realms,1
-2026-12,Fatal Push,Aether Revolt,1
-2026-12,Walking Ballista,Aether Revolt,1
-2026-12,Whir of Invention,Aether Revolt,1
-2026-12,Stock Up,Aetherdrift,3
-2026-12,Wargate,Alara Reborn,1
+2026-12,Ingenious Smith,Adventures in the Forgotten Realms,1
+2026-12,Portable Hole,Adventures in the Forgotten Realms,4
+2026-12,Fatal Push,Aether Revolt,17
+2026-12,Walking Ballista,Aether Revolt,2
+2026-12,Whir of Invention,Aether Revolt,3
+2026-12,Brightglass Gearhulk,Aetherdrift,2
+2026-12,Memory Guardian,Aetherdrift,1
+2026-12,"Mendicant Core, Guidelight",Aetherdrift,1
+2026-12,Stock Up,Aetherdrift,17
+2026-12,The Aetherspark,Aetherdrift,1
+2026-12,Voyage Home,Aetherdrift,1
+2026-12,Stridehangar Automaton,Aetherdrift Commander,1
+2026-12,Wargate,Alara Reborn,2
 2026-12,Elvish Spirit Guide,Alliances,1
-2026-12,Force of Will,Alliances,2
-2026-12,Pyrokinesis,Alliances,1
+2026-12,Force of Will,Alliances,18
+2026-12,Pyrokinesis,Alliances,2
 2026-12,Candelabra of Tawnos,Antiquities,1
-2026-12,Transmute Artifact,Antiquities,1
-2026-12,Evasive Action,Apocalypse,1
-2026-12,Life // Death,Apocalypse,1
+2026-12,Transmute Artifact,Antiquities,3
+2026-12,Evasive Action,Apocalypse,6
+2026-12,Life // Death,Apocalypse,3
 2026-12,"Crystal Skull, Isu Spyglass",Assassin's Creed,1
-2026-12,Badgermole Cub,Avatar: The Last Airbender,1
-2026-12,"Wan Shi Tong, Librarian",Avatar: The Last Airbender,1
-2026-12,Keen-Eyed Curator,Bloomburrow,1
+2026-12,Cloudshift,Avacyn Restored,1
+2026-12,Devastation Tide,Avacyn Restored,1
+2026-12,Restoration Angel,Avacyn Restored,1
+2026-12,Terminus,Avacyn Restored,4
+2026-12,"Aang, Swift Savior // Aang and La, Ocean's Fury",Avatar: The Last Airbender,1
+2026-12,Badgermole Cub,Avatar: The Last Airbender,6
+2026-12,"Mai, Scornful Striker",Avatar: The Last Airbender,2
+2026-12,"Wan Shi Tong, Librarian",Avatar: The Last Airbender,12
+2026-12,Fire Nation Occupation,Avatar: The Last Airbender Eternal,1
+2026-12,Bring to Light,Battle for Zendikar,3
+2026-12,Spellseeker,Battlebond,2
+2026-12,Ninja of the Deep Hours,Betrayers of Kamigawa,1
+2026-12,Artist's Talent,Bloomburrow,1
+2026-12,Feed the Cycle,Bloomburrow,1
+2026-12,Into the Flood Maw,Bloomburrow,2
+2026-12,Keen-Eyed Curator,Bloomburrow,4
 2026-12,Pawpatch Recruit,Bloomburrow,1
 2026-12,Scrapshooter,Bloomburrow,1
-2026-12,Thundertrap Trainer,Bloomburrow,1
-2026-12,Gifts Ungiven,Champions of Kamigawa,1
-2026-12,Sensei's Divining Top,Champions of Kamigawa,1
-2026-12,Mystic Confluence,Commander 2015,1
-2026-12,Retrofitter Foundry,Commander 2018,1
-2026-12,Sevinne's Reclamation,Commander 2019,1
-2026-12,"Laelia, the Blade Reforged",Commander 2021,1
-2026-12,Opposition Agent,Commander Legends,1
-2026-12,Caves of Chaos Adventurer,Commander Legends: Battle for Baldur's Gate,1
-2026-12,"Gut, True Soul Zealot",Commander Legends: Battle for Baldur's Gate,1
-2026-12,"Minsc & Boo, Timeless Heroes",Commander Legends: Battle for Baldur's Gate,2
-2026-12,Seasoned Dungeoneer,Commander Legends: Battle for Baldur's Gate,1
-2026-12,Undermountain Adventurer,Commander Legends: Battle for Baldur's Gate,1
-2026-12,White Plume Adventurer,Commander Legends: Battle for Baldur's Gate,1
-2026-12,Noble Hierarch,Conflux,1
-2026-12,Path to Exile,Conflux,2
+2026-12,Thundertrap Trainer,Bloomburrow,5
+2026-12,Gifts Ungiven,Champions of Kamigawa,7
+2026-12,Sakura-Tribe Elder,Champions of Kamigawa,2
+2026-12,Sensei's Divining Top,Champions of Kamigawa,4
+2026-12,Counterbalance,Coldsnap,1
+2026-12,Mishra's Bauble,Coldsnap,4
+2026-12,Flusterstorm,Commander 2011,1
+2026-12,Scavenging Ooze,Commander 2011,2
+2026-12,Toxic Deluge,Commander 2013,2
+2026-12,True-Name Nemesis,Commander 2013,1
+2026-12,"Titania, Protector of Argoth",Commander 2014,1
+2026-12,Mystic Confluence,Commander 2015,2
+2026-12,Retrofitter Foundry,Commander 2018,4
+2026-12,"Yuriko, the Tiger's Shadow",Commander 2018,1
+2026-12,Sevinne's Reclamation,Commander 2019,4
+2026-12,"Laelia, the Blade Reforged",Commander 2021,6
+2026-12,Pest Infestation,Commander 2021,1
+2026-12,Hullbreacher,Commander Legends,2
+2026-12,Opposition Agent,Commander Legends,16
+2026-12,Caves of Chaos Adventurer,Commander Legends: Battle for Baldur's Gate,5
+2026-12,"Gut, True Soul Zealot",Commander Legends: Battle for Baldur's Gate,4
+2026-12,"Minsc & Boo, Timeless Heroes",Commander Legends: Battle for Baldur's Gate,9
+2026-12,Seasoned Dungeoneer,Commander Legends: Battle for Baldur's Gate,2
+2026-12,Undermountain Adventurer,Commander Legends: Battle for Baldur's Gate,3
+2026-12,White Plume Adventurer,Commander Legends: Battle for Baldur's Gate,2
+2026-12,Darksteel Monolith,Commander Masters,1
+2026-12,Rise of the Eldrazi,Commander Masters,1
+2026-12,Noble Hierarch,Conflux,7
+2026-12,Path to Exile,Conflux,11
 2026-12,Dack Fayden,Conspiracy,1
-2026-12,Recruiter of the Guard,Conspiracy: Take the Crown,1
+2026-12,Palace Jailer,Conspiracy: Take the Crown,1
+2026-12,Recruiter of the Guard,Conspiracy: Take the Crown,2
+2026-12,"Sai, Master Thopterist",Core Set 2019,1
+2026-12,Stitcher's Supplier,Core Set 2019,3
 2026-12,Drawn from Dreams,Core Set 2020,1
+2026-12,Elvish Reclaimer,Core Set 2020,3
 2026-12,"Golos, Tireless Pilgrim",Core Set 2020,1
-2026-12,Manifold Key,Core Set 2020,1
+2026-12,Manifold Key,Core Set 2020,3
 2026-12,Mystic Forge,Core Set 2020,1
-2026-12,Veil of Summer,Core Set 2020,1
-2026-12,"Thalia, Guardian of Thraben",Dark Ascension,1
-2026-12,Thought Scour,Dark Ascension,1
-2026-12,Skullclamp,Darksteel,1
+2026-12,Veil of Summer,Core Set 2020,4
+2026-12,Grafdigger's Cage,Dark Ascension,2
+2026-12,"Thalia, Guardian of Thraben",Dark Ascension,2
+2026-12,Thought Scour,Dark Ascension,5
+2026-12,Arcbound Ravager,Darksteel,1
+2026-12,Reshape,Darksteel,2
+2026-12,Skullclamp,Darksteel,8
 2026-12,Trinisphere,Darksteel,1
 2026-12,Azorius Signet,Dissension,1
+2026-12,Infernal Tutor,Dissension,1
 2026-12,Simic Signet,Dissension,1
-2026-12,Spell Snare,Dissension,2
-2026-12,Leyline Binding,Dominaria United,1
-2026-12,Abhorrent Oculus,Duskmourn: House of Horror,1
+2026-12,Spell Snare,Dissension,11
+2026-12,Banish to Another Universe,Doctor Who,1
+2026-12,Weeping Angel,Doctor Who,1
+2026-12,"Karn, Scion of Urza",Dominaria,1
+2026-12,"Teferi, Hero of Dominaria",Dominaria,2
+2026-12,Voltaic Servant,Dominaria,2
+2026-12,Cut Down,Dominaria United,2
+2026-12,Leyline Binding,Dominaria United,5
+2026-12,"Sheoldred, the Apocalypse",Dominaria United,3
+2026-12,Dragonlord Dromoka,Dragons of Tarkir,1
+2026-12,Kolaghan's Command,Dragons of Tarkir,2
+2026-12,Abhorrent Oculus,Duskmourn: House of Horror,10
+2026-12,Demonic Counsel,Duskmourn: House of Horror,1
 2026-12,Enduring Innocence,Duskmourn: House of Horror,1
-2026-12,Fear of Missing Out,Duskmourn: House of Horror,1
-2026-12,Ghost Vacuum,Duskmourn: House of Horror,1
-2026-12,Unstoppable Slasher,Duskmourn: House of Horror,1
+2026-12,Fear of Missing Out,Duskmourn: House of Horror,4
+2026-12,Ghost Vacuum,Duskmourn: House of Horror,6
+2026-12,"Kaito, Bane of Nightmares",Duskmourn: House of Horror,3
+2026-12,Overlord of the Balemurk,Duskmourn: House of Horror,7
+2026-12,Screaming Nemesis,Duskmourn: House of Horror,3
+2026-12,Unstoppable Slasher,Duskmourn: House of Horror,2
 2026-12,Wildfire Wickerfolk,Duskmourn: House of Horror,1
-2026-12,Metamorphosis Fanatic,Duskmourn: House of Horror Commander,1
-2026-12,Ursine Monstrosity,Duskmourn: House of Horror Commander,1
-2026-12,Consult the Star Charts,Edge of Eternities,2
-2026-12,Frenzied Baloth,Edge of Eternities,1
-2026-12,Quantum Riddler,Edge of Eternities,1
-2026-12,Scour for Scrap,Edge of Eternities,1
+2026-12,Metamorphosis Fanatic,Duskmourn: House of Horror Commander,10
+2026-12,Ursine Monstrosity,Duskmourn: House of Horror Commander,3
+2026-12,Consult the Star Charts,Edge of Eternities,13
+2026-12,Cosmogoyf,Edge of Eternities,1
+2026-12,Frenzied Baloth,Edge of Eternities,5
+2026-12,Icetill Explorer,Edge of Eternities,5
+2026-12,Ouroboroid,Edge of Eternities,5
+2026-12,Quantum Riddler,Edge of Eternities,12
+2026-12,Scour for Scrap,Edge of Eternities,2
 2026-12,Starfield Shepherd,Edge of Eternities,1
-2026-12,"Tezzeret, Cruel Captain",Edge of Eternities,1
-2026-12,Eldritch Evolution,Eldritch Moon,1
-2026-12,Oath of Druids,Exodus,1
-2026-12,Price of Progress,Exodus,1
-2026-12,Pre-War Formalwear,Fallout,1
-2026-12,Serum Visions,Fifth Dawn,1
-2026-12,Trinket Mage,Fifth Dawn,1
-2026-12,"Cloud, Midgar Mercenary",Final Fantasy,1
-2026-12,Scythecat Cub,Foundations Jumpstart,1
-2026-12,Aven Mindcensor,Future Sight,1
-2026-12,Logic Knot,Future Sight,1
-2026-12,Magus of the Moon,Future Sight,2
+2026-12,"Tezzeret, Cruel Captain",Edge of Eternities,7
+2026-12,Collective Brutality,Eldritch Moon,1
+2026-12,Eldritch Evolution,Eldritch Moon,7
+2026-12,"Emrakul, the Promised End",Eldritch Moon,1
+2026-12,Oath of Druids,Exodus,5
+2026-12,Price of Progress,Exodus,5
+2026-12,Hymn to Tourach,Fallen Empires,1
+2026-12,Pre-War Formalwear,Fallout,2
+2026-12,Synth Eradicator,Fallout,2
+2026-12,Cranial Plating,Fifth Dawn,1
+2026-12,Eternal Witness,Fifth Dawn,1
+2026-12,Grinding Station,Fifth Dawn,1
+2026-12,Pentad Prism,Fifth Dawn,2
+2026-12,Serum Visions,Fifth Dawn,7
+2026-12,Trinket Mage,Fifth Dawn,4
+2026-12,Astrologian's Planisphere,Final Fantasy,1
+2026-12,"Cloud, Midgar Mercenary",Final Fantasy,2
+2026-12,Machinist's Arsenal,Final Fantasy,1
+2026-12,Resentful Revelation,Final Fantasy,1
+2026-12,Valkyrie Aerial Unit,Final Fantasy,1
+2026-12,"Ivora, Insatiable Heir",Foundations Jumpstart,3
+2026-12,Scythecat Cub,Foundations Jumpstart,5
+2026-12,Aven Mindcensor,Future Sight,4
+2026-12,Logic Knot,Future Sight,2
+2026-12,Magus of the Moon,Future Sight,7
+2026-12,Tarmogoyf,Future Sight,2
+2026-12,"Venser, Shaper Savant",Future Sight,1
 2026-12,Izzet Signet,Guildpact,1
-2026-12,Memory Lapse,Homelands,1
-2026-12,Brainstorm,Ice Age,3
-2026-12,Portent,Ice Age,1
-2026-12,Snapcaster Mage,Innistrad,1
-2026-12,Consider,Innistrad: Midnight Hunt,1
-2026-12,Graveyard Trespasser // Graveyard Glutton,Innistrad: Midnight Hunt,1
+2026-12,Assassin's Trophy,Guilds of Ravnica,6
+2026-12,Memory Lapse,Homelands,8
+2026-12,Abrade,Hour of Devastation,4
+2026-12,Brainstorm,Ice Age,21
+2026-12,Demonic Consultation,Ice Age,2
+2026-12,Fyndhorn Elves,Ice Age,2
+2026-12,Jeweled Amulet,Ice Age,1
+2026-12,Nature's Lore,Ice Age,2
+2026-12,Orcish Lumberjack,Ice Age,1
+2026-12,Portent,Ice Age,3
+2026-12,Urza's Bauble,Ice Age,4
+2026-12,Avacyn's Pilgrim,Innistrad,2
+2026-12,Snapcaster Mage,Innistrad,13
+2026-12,Bloodtithe Harvester,Innistrad: Crimson Vow,1
+2026-12,Cemetery Gatekeeper,Innistrad: Crimson Vow,2
+2026-12,Dread Fugue,Innistrad: Crimson Vow,8
+2026-12,Voldaren Epicure,Innistrad: Crimson Vow,1
+2026-12,Cathar Commando,Innistrad: Midnight Hunt,1
+2026-12,Consider,Innistrad: Midnight Hunt,14
+2026-12,Fateful Absence,Innistrad: Midnight Hunt,1
+2026-12,Graveyard Trespasser // Graveyard Glutton,Innistrad: Midnight Hunt,2
 2026-12,Memory Deluge,Innistrad: Midnight Hunt,1
-2026-12,Opt,Invasion,1
-2026-12,Mental Note,Judgment,1
+2026-12,Moonsilver Key,Innistrad: Midnight Hunt,1
+2026-12,Fact or Fiction,Invasion,1
+2026-12,Opt,Invasion,10
+2026-12,Kitesail Freebooter,Ixalan,1
+2026-12,Mental Note,Judgment,4
+2026-12,Sylvan Safekeeper,Judgment,4
 2026-12,"Indoraptor, the Perfect Hybrid",Jurassic World Collection,1
+2026-12,Permission Denied,Jurassic World Collection,1
 2026-12,Paradox Engine,Kaladesh Inventions,1
 2026-12,Search for Glory,Kaldheim,1
-2026-12,Fable of the Mirror-Breaker // Reflection of Kiki-Jiki,Kamigawa: Neon Dynasty,1
-2026-12,Lion Sash,Kamigawa: Neon Dynasty,1
-2026-12,March of Otherworldly Light,Kamigawa: Neon Dynasty,1
-2026-12,Reality Heist,Kamigawa: Neon Dynasty,1
-2026-12,Dig Through Time,Khans of Tarkir,1
-2026-12,Chain Lightning,Legends,3
-2026-12,Mana Drain,Legends,1
-2026-12,Ancestral Recall,Limited Edition Alpha,1
-2026-12,Animate Dead,Limited Edition Alpha,1
+2026-12,Fable of the Mirror-Breaker // Reflection of Kiki-Jiki,Kamigawa: Neon Dynasty,6
+2026-12,Kumano Faces Kakkazan // Etching of Kumano,Kamigawa: Neon Dynasty,2
+2026-12,Lion Sash,Kamigawa: Neon Dynasty,2
+2026-12,March of Otherworldly Light,Kamigawa: Neon Dynasty,8
+2026-12,Michiko's Reign of Truth // Portrait of Michiko,Kamigawa: Neon Dynasty,1
+2026-12,Moon-Circuit Hacker,Kamigawa: Neon Dynasty,1
+2026-12,Patchwork Automaton,Kamigawa: Neon Dynasty,1
+2026-12,Reality Heist,Kamigawa: Neon Dynasty,2
+2026-12,The Wandering Emperor,Kamigawa: Neon Dynasty,1
+2026-12,Dig Through Time,Khans of Tarkir,8
+2026-12,Treasure Cruise,Khans of Tarkir,4
+2026-12,Chain Lightning,Legends,11
+2026-12,Land Tax,Legends,1
+2026-12,Mana Drain,Legends,6
+2026-12,Ancestral Recall,Limited Edition Alpha,2
+2026-12,Animate Dead,Limited Edition Alpha,9
 2026-12,Balance,Limited Edition Alpha,1
 2026-12,Basalt Monolith,Limited Edition Alpha,1
 2026-12,Berserk,Limited Edition Alpha,1
-2026-12,Birds of Paradise,Limited Edition Alpha,1
-2026-12,Counterspell,Limited Edition Alpha,2
-2026-12,Lightning Bolt,Limited Edition Alpha,3
-2026-12,Mana Vault,Limited Edition Alpha,1
-2026-12,Mox Jet,Limited Edition Alpha,1
-2026-12,Mox Pearl,Limited Edition Alpha,1
-2026-12,Regrowth,Limited Edition Alpha,1
-2026-12,Sol Ring,Limited Edition Alpha,2
-2026-12,Swords to Plowshares,Limited Edition Alpha,2
-2026-12,Time Walk,Limited Edition Alpha,1
+2026-12,Birds of Paradise,Limited Edition Alpha,7
+2026-12,Black Lotus,Limited Edition Alpha,1
+2026-12,Channel,Limited Edition Alpha,1
+2026-12,Copy Artifact,Limited Edition Alpha,1
+2026-12,Counterspell,Limited Edition Alpha,18
+2026-12,Dark Ritual,Limited Edition Alpha,2
+2026-12,Fastbond,Limited Edition Alpha,1
+2026-12,Lightning Bolt,Limited Edition Alpha,16
+2026-12,Llanowar Elves,Limited Edition Alpha,5
+2026-12,Mana Vault,Limited Edition Alpha,2
+2026-12,Mind Twist,Limited Edition Alpha,1
+2026-12,Mox Emerald,Limited Edition Alpha,6
+2026-12,Mox Jet,Limited Edition Alpha,10
+2026-12,Mox Pearl,Limited Edition Alpha,3
+2026-12,Mox Ruby,Limited Edition Alpha,5
+2026-12,Mox Sapphire,Limited Edition Alpha,6
+2026-12,Regrowth,Limited Edition Alpha,6
+2026-12,Sol Ring,Limited Edition Alpha,3
+2026-12,Swords to Plowshares,Limited Edition Alpha,13
+2026-12,Time Vault,Limited Edition Alpha,2
+2026-12,Time Walk,Limited Edition Alpha,6
+2026-12,Wheel of Fortune,Limited Edition Alpha,1
 2026-12,Wild Growth,Limited Edition Alpha,1
-2026-12,Ponder,Lorwyn,3
+2026-12,Cryptic Command,Lorwyn,1
+2026-12,Ponder,Lorwyn,21
 2026-12,Rings of Brighthearth,Lorwyn,1
-2026-12,Thoughtseize,Lorwyn,1
+2026-12,Thoughtseize,Lorwyn,17
+2026-12,Formidable Speaker,Lorwyn Eclipsed,4
+2026-12,Hexing Squelcher,Lorwyn Eclipsed,2
 2026-12,Kinscaer Sentry,Lorwyn Eclipsed,1
-2026-12,Moonshadow,Lorwyn Eclipsed,1
-2026-12,Preordain,Magic 2011,2
+2026-12,Moonshadow,Lorwyn Eclipsed,8
+2026-12,Silence,Magic 2010,1
+2026-12,Preordain,Magic 2011,20
+2026-12,Steel Overseer,Magic 2011,1
+2026-12,Elvish Mystic,Magic 2014,2
+2026-12,Dark Petition,Magic Origins,1
+2026-12,Hangarback Walker,Magic Origins,1
+2026-12,Faerie Mastermind,March of the Machine,1
 2026-12,Phyrexian Censor,March of the Machine,1
-2026-12,Death-Greeter's Champion,March of the Machine Commander,1
-2026-12,Avengers Disassembled,Marvel Super Heroes,1
+2026-12,Death-Greeter's Champion,March of the Machine Commander,6
+2026-12,"Sigarda, Font of Blessings",March of the Machine: The Aftermath,1
+2026-12,Avengers Disassembled,Marvel Super Heroes,3
+2026-12,"Black Widow, Super Spy",Marvel Super Heroes,2
 2026-12,"Cloak and Dagger, Entwined",Marvel Super Heroes,1
-2026-12,Jennifer Walters // The Sensational She-Hulk,Marvel Super Heroes,1
-2026-12,Fantastic Elasticity,Marvel Super Heroes Commander,1
-2026-12,Mana Crypt,Masters Edition II,1
-2026-12,Enlightened Tutor,Mirage,1
-2026-12,Aether Spellbomb,Mirrodin,1
-2026-12,Chrome Mox,Mirrodin,2
-2026-12,Fabricate,Mirrodin,1
-2026-12,Sylvan Scrying,Mirrodin,1
-2026-12,Talisman of Dominance,Mirrodin,1
-2026-12,Talisman of Progress,Mirrodin,1
-2026-12,Talisman of Unity,Mirrodin,1
-2026-12,Green Sun's Zenith,Mirrodin Besieged,1
-2026-12,Archmage's Charm,Modern Horizons,1
-2026-12,Collector Ouphe,Modern Horizons,1
-2026-12,Ephemerate,Modern Horizons,1
-2026-12,Force of Negation,Modern Horizons,2
+2026-12,"Hawkeye, Master Marksman",Marvel Super Heroes,2
+2026-12,Iron Man Armor,Marvel Super Heroes,1
+2026-12,Jennifer Walters // The Sensational She-Hulk,Marvel Super Heroes,2
+2026-12,"Mole Man, Moloid Master",Marvel Super Heroes,4
+2026-12,"Night Nurse, Healer of Heroes",Marvel Super Heroes,1
+2026-12,"Shuri, Wakandan Inventor",Marvel Super Heroes,1
+2026-12,The Ten Rings,Marvel Super Heroes,1
+2026-12,The Wondrous Wasp,Marvel Super Heroes,3
+2026-12,Fantastic Elasticity,Marvel Super Heroes Commander,5
+2026-12,"Okoye, Mighty and Adored",Marvel Super Heroes Commander,1
+2026-12,The Fantasticar,Marvel Super Heroes Commander,1
+2026-12,Mana Crypt,Masters Edition II,2
+2026-12,Snuff Out,Mercadian Masques,12
+2026-12,Enlightened Tutor,Mirage,4
+2026-12,Lion's Eye Diamond,Mirage,2
+2026-12,Mystical Tutor,Mirage,6
+2026-12,Worldly Tutor,Mirage,5
+2026-12,Aether Spellbomb,Mirrodin,4
+2026-12,Chrome Mox,Mirrodin,10
+2026-12,Fabricate,Mirrodin,3
+2026-12,Lightning Greaves,Mirrodin,1
+2026-12,Sylvan Scrying,Mirrodin,2
+2026-12,Talisman of Dominance,Mirrodin,3
+2026-12,Talisman of Progress,Mirrodin,2
+2026-12,Talisman of Unity,Mirrodin,2
+2026-12,Thoughtcast,Mirrodin,1
+2026-12,Welding Jar,Mirrodin,1
+2026-12,Green Sun's Zenith,Mirrodin Besieged,6
+2026-12,Archmage's Charm,Modern Horizons,2
+2026-12,Collector Ouphe,Modern Horizons,4
+2026-12,Ephemerate,Modern Horizons,3
+2026-12,Fallen Shinobi,Modern Horizons,1
+2026-12,Force of Negation,Modern Horizons,18
 2026-12,Giver of Runes,Modern Horizons,1
-2026-12,Hexdrinker,Modern Horizons,1
-2026-12,Ranger-Captain of Eos,Modern Horizons,1
+2026-12,Hexdrinker,Modern Horizons,2
+2026-12,"Hogaak, Arisen Necropolis",Modern Horizons,3
+2026-12,Ice-Fang Coatl,Modern Horizons,1
+2026-12,Ingenious Infiltrator,Modern Horizons,1
+2026-12,On Thin Ice,Modern Horizons,1
+2026-12,Ranger-Captain of Eos,Modern Horizons,2
+2026-12,Seasoned Pyromancer,Modern Horizons,2
 2026-12,Talisman of Creativity,Modern Horizons,1
-2026-12,Talisman of Curiosity,Modern Horizons,1
-2026-12,"Urza, Lord High Artificer",Modern Horizons,1
-2026-12,Wrenn and Six,Modern Horizons,2
-2026-12,Dauthi Voidwalker,Modern Horizons 2,1
-2026-12,Dress Down,Modern Horizons 2,1
-2026-12,Endurance,Modern Horizons 2,1
-2026-12,Fury,Modern Horizons 2,2
-2026-12,Grief,Modern Horizons 2,1
-2026-12,"Grist, the Hunger Tide",Modern Horizons 2,1
-2026-12,Ignoble Hierarch,Modern Horizons 2,1
-2026-12,Lose Focus,Modern Horizons 2,2
-2026-12,Murktide Regent,Modern Horizons 2,1
-2026-12,Prismatic Ending,Modern Horizons 2,1
-2026-12,"Ragavan, Nimble Pilferer",Modern Horizons 2,2
-2026-12,Solitude,Modern Horizons 2,1
-2026-12,Subtlety,Modern Horizons 2,1
-2026-12,Unholy Heat,Modern Horizons 2,1
-2026-12,"Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",Modern Horizons 3,1
-2026-12,Emperor of Bones,Modern Horizons 3,1
+2026-12,Talisman of Curiosity,Modern Horizons,2
+2026-12,Tribute Mage,Modern Horizons,1
+2026-12,"Urza, Lord High Artificer",Modern Horizons,4
+2026-12,Wrenn and Six,Modern Horizons,7
+2026-12,Bone Shards,Modern Horizons 2,1
+2026-12,Damn,Modern Horizons 2,1
+2026-12,Dauthi Voidwalker,Modern Horizons 2,11
+2026-12,Dragon's Rage Channeler,Modern Horizons 2,4
+2026-12,Dress Down,Modern Horizons 2,4
+2026-12,Endurance,Modern Horizons 2,7
+2026-12,Esper Sentinel,Modern Horizons 2,1
+2026-12,Fury,Modern Horizons 2,12
+2026-12,Grief,Modern Horizons 2,7
+2026-12,"Grist, the Hunger Tide",Modern Horizons 2,6
+2026-12,Ignoble Hierarch,Modern Horizons 2,6
+2026-12,Lose Focus,Modern Horizons 2,14
+2026-12,Murktide Regent,Modern Horizons 2,10
+2026-12,Nettlecyst,Modern Horizons 2,1
+2026-12,Prismatic Ending,Modern Horizons 2,9
+2026-12,Profane Tutor,Modern Horizons 2,4
+2026-12,"Ragavan, Nimble Pilferer",Modern Horizons 2,11
+2026-12,Solitude,Modern Horizons 2,6
+2026-12,Subtlety,Modern Horizons 2,7
+2026-12,Thought Monitor,Modern Horizons 2,1
+2026-12,Unholy Heat,Modern Horizons 2,7
+2026-12,"Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",Modern Horizons 3,3
+2026-12,Birthing Ritual,Modern Horizons 3,1
+2026-12,Brainsurge,Modern Horizons 3,8
+2026-12,Detective's Phoenix,Modern Horizons 3,2
+2026-12,Emperor of Bones,Modern Horizons 3,12
 2026-12,Fanatic of Rhonas,Modern Horizons 3,1
-2026-12,Galvanic Discharge,Modern Horizons 3,2
+2026-12,Galvanic Discharge,Modern Horizons 3,11
 2026-12,Guide of Souls,Modern Horizons 3,1
-2026-12,Harbinger of the Seas,Modern Horizons 3,1
-2026-12,Invert Polarity,Modern Horizons 3,2
+2026-12,Harbinger of the Seas,Modern Horizons 3,5
+2026-12,Invert Polarity,Modern Horizons 3,8
 2026-12,Kozilek's Command,Modern Horizons 3,1
+2026-12,Malevolent Rumble,Modern Horizons 3,7
+2026-12,"Nadu, Winged Wisdom",Modern Horizons 3,1
+2026-12,Nethergoyf,Modern Horizons 3,8
 2026-12,Ocelot Pride,Modern Horizons 3,1
-2026-12,"Phelia, Exuberant Shepherd",Modern Horizons 3,1
-2026-12,"Phlage, Titan of Fire's Fury",Modern Horizons 3,1
-2026-12,Sowing Mycospawn,Modern Horizons 3,1
-2026-12,"Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",Modern Horizons 3,1
-2026-12,Vexing Bauble,Modern Horizons 3,1
-2026-12,Wrath of the Skies,Modern Horizons 3,1
-2026-12,Barrowgoyf,Modern Horizons 3 Commander,1
+2026-12,"Phelia, Exuberant Shepherd",Modern Horizons 3,4
+2026-12,"Phlage, Titan of Fire's Fury",Modern Horizons 3,4
+2026-12,Planar Genesis,Modern Horizons 3,3
+2026-12,Psychic Frog,Modern Horizons 3,6
+2026-12,Six,Modern Horizons 3,3
+2026-12,Sowing Mycospawn,Modern Horizons 3,3
+2026-12,Springheart Nantuko,Modern Horizons 3,1
+2026-12,Static Prison,Modern Horizons 3,1
+2026-12,"Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",Modern Horizons 3,8
+2026-12,Vexing Bauble,Modern Horizons 3,2
+2026-12,Wight of the Reliquary,Modern Horizons 3,3
+2026-12,Wrath of the Skies,Modern Horizons 3,5
+2026-12,Barrowgoyf,Modern Horizons 3 Commander,14
 2026-12,Bloodbraid Challenger,Modern Horizons 3 Commander,1
-2026-12,Pyrogoyf,Modern Horizons 3 Commander,2
-2026-12,Forensic Gadgeteer,Murders at Karlov Manor,1
-2026-12,No More Lies,Murders at Karlov Manor,1
-2026-12,Daze,Nemesis,1
-2026-12,Dismember,New Phyrexia,1
-2026-12,Gitaxian Probe,New Phyrexia,2
-2026-12,Mental Misstep,New Phyrexia,4
-2026-12,Phyrexian Metamorph,New Phyrexia,1
+2026-12,Pyrogoyf,Modern Horizons 3 Commander,9
+2026-12,Idyllic Tutor,Morningtide,1
+2026-12,Scapeshift,Morningtide,2
+2026-12,Vendilion Clique,Morningtide,2
+2026-12,Forensic Gadgeteer,Murders at Karlov Manor,2
+2026-12,"Lazav, Wearer of Faces",Murders at Karlov Manor,1
+2026-12,Long Goodbye,Murders at Karlov Manor,3
+2026-12,No More Lies,Murders at Karlov Manor,9
+2026-12,Daze,Nemesis,10
+2026-12,Kappa Cannoneer,Neon Dynasty Commander,2
+2026-12,"Shorikai, Genesis Engine",Neon Dynasty Commander,1
+2026-12,Dismember,New Phyrexia,15
+2026-12,Gitaxian Probe,New Phyrexia,16
+2026-12,Mental Misstep,New Phyrexia,17
+2026-12,Noxious Revival,New Phyrexia,2
+2026-12,Phyrexian Metamorph,New Phyrexia,2
+2026-12,Entomb,Odyssey,4
+2026-12,Peek,Odyssey,1
+2026-12,Tainted Pact,Odyssey,1
+2026-12,Chain of Vapor,Onslaught,1
+2026-12,Aven Interrupter,Outlaws of Thunder Junction,1
+2026-12,"Bristly Bill, Spine Sower",Outlaws of Thunder Junction,1
+2026-12,Duelist of the Mind,Outlaws of Thunder Junction,1
 2026-12,Goldvein Hydra,Outlaws of Thunder Junction,1
-2026-12,Three Steps Ahead,Outlaws of Thunder Junction,1
-2026-12,Bloated Contaminator,Phyrexia: All Will Be One,1
-2026-12,Cankerbloom,Phyrexia: All Will Be One,1
+2026-12,High Noon,Outlaws of Thunder Junction,1
+2026-12,Pillage the Bog,Outlaws of Thunder Junction,1
+2026-12,Three Steps Ahead,Outlaws of Thunder Junction,2
+2026-12,"Atraxa, Grand Unifier",Phyrexia: All Will Be One,2
+2026-12,Bloated Contaminator,Phyrexia: All Will Be One,2
+2026-12,Cankerbloom,Phyrexia: All Will Be One,3
+2026-12,"Jace, the Perfected Mind",Phyrexia: All Will Be One,1
 2026-12,"Thrun, Breaker of Silence",Phyrexia: All Will Be One,1
-2026-12,Simian Spirit Guide,Planar Chaos,1
-2026-12,Orim's Chant,Planeshift,1
-2026-12,Sleight of Hand,Portal Second Age,1
-2026-12,Muddle the Mixture,Ravnica: City of Guilds,1
-2026-12,Remand,Ravnica: City of Guilds,2
-2026-12,"Chandra, Chill of Compliance",Reality Fracture,1
-2026-12,Stingcaster Mage,Reality Fracture,1
-2026-12,"The Theorist, Jace Beleren",Reality Fracture,2
-2026-12,Deathrite Shaman,Return to Ravnica,2
-2026-12,Flame Slash,Rise of the Eldrazi,3
-2026-12,Inquisition of Kozilek,Rise of the Eldrazi,1
-2026-12,Mox Opal,Scars of Mirrodin,1
-2026-12,Emeritus of Ideation // Ancestral Recall,Secrets of Strixhaven,1
-2026-12,Erode,Secrets of Strixhaven,2
-2026-12,Flashback,Secrets of Strixhaven,1
-2026-12,Flow State,Secrets of Strixhaven,2
-2026-12,Tezzeret the Seeker,Shards of Alara,1
+2026-12,Simian Spirit Guide,Planar Chaos,2
+2026-12,Baleful Strix,Planechase 2012,6
+2026-12,Eladamri's Call,Planeshift,1
+2026-12,Orim's Chant,Planeshift,2
+2026-12,Personal Tutor,Portal,3
+2026-12,Sleight of Hand,Portal Second Age,10
+2026-12,Temporal Manipulation,Portal Second Age,2
+2026-12,Capture of Jingzhou,Portal Three Kingdoms,2
+2026-12,Imperial Seal,Portal Three Kingdoms,1
+2026-12,Three Visits,Portal Three Kingdoms,2
+2026-12,Rhystic Tutor,Prophecy,1
+2026-12,Growth Spiral,Ravnica Allegiance,2
+2026-12,Chord of Calling,Ravnica: City of Guilds,1
+2026-12,Dark Confidant,Ravnica: City of Guilds,1
+2026-12,Farseek,Ravnica: City of Guilds,2
+2026-12,Life from the Loam,Ravnica: City of Guilds,3
+2026-12,Muddle the Mixture,Ravnica: City of Guilds,5
+2026-12,Perplex,Ravnica: City of Guilds,1
+2026-12,Remand,Ravnica: City of Guilds,17
+2026-12,Shred Memory,Ravnica: City of Guilds,2
+2026-12,Carnage Interpreter,Ravnica: Clue Edition,3
+2026-12,Headliner Scarlett,Ravnica: Clue Edition,5
+2026-12,Carnivorous Cultivator // Enroot,Reality Fracture,4
+2026-12,"Chandra, Chill of Compliance",Reality Fracture,4
+2026-12,Dark Matter Manipulator,Reality Fracture,3
+2026-12,"Samut, Hazoret's Champion",Reality Fracture,2
+2026-12,Simulacrum Shaper,Reality Fracture,1
+2026-12,Stingcaster Mage,Reality Fracture,2
+2026-12,The Echoverse Fulcrum,Reality Fracture,1
+2026-12,"The Theorist, Jace Beleren",Reality Fracture,8
+2026-12,Theorix Charm,Reality Fracture,2
+2026-12,"Traxos, Academy Guardian",Reality Fracture,1
+2026-12,Abrupt Decay,Return to Ravnica,8
+2026-12,Deathrite Shaman,Return to Ravnica,15
+2026-12,Supreme Verdict,Return to Ravnica,1
+2026-12,Deprive,Rise of the Eldrazi,1
+2026-12,"Emrakul, the Aeons Torn",Rise of the Eldrazi,1
+2026-12,Flame Slash,Rise of the Eldrazi,9
+2026-12,Inquisition of Kozilek,Rise of the Eldrazi,17
+2026-12,"Ulamog, the Infinite Gyre",Rise of the Eldrazi,1
+2026-12,Etched Champion,Scars of Mirrodin,1
+2026-12,Mox Opal,Scars of Mirrodin,5
+2026-12,Nihil Spellbomb,Scars of Mirrodin,1
+2026-12,Brain Freeze,Scourge,2
+2026-12,Stifle,Scourge,4
+2026-12,Tendrils of Agony,Scourge,1
+2026-12,"Deadpool, Trading Card",Secret Lair Drop,1
+2026-12,Emeritus of Abundance // Regrowth,Secrets of Strixhaven,2
+2026-12,Emeritus of Ideation // Ancestral Recall,Secrets of Strixhaven,3
+2026-12,Erode,Secrets of Strixhaven,10
+2026-12,Flashback,Secrets of Strixhaven,6
+2026-12,Flow State,Secrets of Strixhaven,17
+2026-12,Prismari Charm,Secrets of Strixhaven,3
+2026-12,Skycoach Conductor // All Aboard,Secrets of Strixhaven,1
+2026-12,Beseech the Queen,Shadowmoor,1
+2026-12,Rite of Consumption,Shadowmoor,1
+2026-12,Essence Flux,Shadows over Innistrad,1
+2026-12,Thing in the Ice // Awoken Horror,Shadows over Innistrad,1
+2026-12,Thraben Inspector,Shadows over Innistrad,1
+2026-12,Ethersworn Canonist,Shards of Alara,1
+2026-12,Master of Etherium,Shards of Alara,1
+2026-12,Tezzeret the Seeker,Shards of Alara,3
 2026-12,Tidehollow Sculler,Shards of Alara,1
-2026-12,Anthropological Mission,Star Trek,1
-2026-12,Salt Vampire,Star Trek,1
-2026-12,Test of Courage,Star Trek,1
+2026-12,Anthropological Mission,Star Trek,3
+2026-12,Genesis Device,Star Trek,2
+2026-12,"Nog, Ambitious Cadet",Star Trek,2
+2026-12,Salt Vampire,Star Trek,3
+2026-12,"Seven of Nine, Unassimilated",Star Trek,2
+2026-12,"Spock, Always Your Friend",Star Trek,2
+2026-12,Subcommander T'Pol,Star Trek,2
+2026-12,Test of Courage,Star Trek,2
 2026-12,"Ezri Dax, Newly Joined",Star Trek Commander,1
-2026-12,Ledger Shredder,Streets of New Capenna,1
-2026-12,Expressive Iteration,Strixhaven: School of Mages,2
-2026-12,Ensnaring Bridge,Stronghold,1
-2026-12,Mana Leak,Stronghold,2
-2026-12,Mox Diamond,Stronghold,1
-2026-12,Forth Eorlingas!,Tales of Middle-earth Commander,1
-2026-12,Legolas's Quick Reflexes,Tales of Middle-earth Commander,1
-2026-12,Auroral Procession,Tarkir: Dragonstorm,1
+2026-12,Grim Tutor,Starter 1999,2
+2026-12,Ledger Shredder,Streets of New Capenna,3
+2026-12,Unlicensed Hearse,Streets of New Capenna,2
+2026-12,Expressive Iteration,Strixhaven: School of Mages,8
+2026-12,Solve the Equation,Strixhaven: School of Mages,3
+2026-12,Witherbloom Command,Strixhaven: School of Mages,3
+2026-12,Ensnaring Bridge,Stronghold,3
+2026-12,Mana Leak,Stronghold,17
+2026-12,Mox Diamond,Stronghold,11
+2026-12,Nomads en-Kor,Stronghold,1
+2026-12,Forth Eorlingas!,Tales of Middle-earth Commander,6
+2026-12,Legolas's Quick Reflexes,Tales of Middle-earth Commander,3
+2026-12,Auroral Procession,Tarkir: Dragonstorm,6
 2026-12,Clarion Conqueror,Tarkir: Dragonstorm,1
+2026-12,Rakshasa's Bargain,Tarkir: Dragonstorm,1
 2026-12,"Surrak, Elusive Hunter",Tarkir: Dragonstorm,1
-2026-12,"Ugin, Eye of the Storms",Tarkir: Dragonstorm,1
-2026-12,"Ureni, the Song Unending",Tarkir: Dragonstorm,1
-2026-12,Voice of Victory,Tarkir: Dragonstorm,1
+2026-12,Tersa Lightshatter,Tarkir: Dragonstorm,2
+2026-12,"Ugin, Eye of the Storms",Tarkir: Dragonstorm,2
+2026-12,"Ureni, the Song Unending",Tarkir: Dragonstorm,2
+2026-12,Voice of Victory,Tarkir: Dragonstorm,3
 2026-12,Warden of the Grove,Tarkir: Dragonstorm,1
+2026-12,"Agent Bishop, Man in Black",Teenage Mutant Ninja Turtles,1
+2026-12,Does Machines,Teenage Mutant Ninja Turtles,1
+2026-12,"Krang, Master Mind",Teenage Mutant Ninja Turtles,1
 2026-12,Super Shredder,Teenage Mutant Ninja Turtles,1
+2026-12,Technodrome,Teenage Mutant Ninja Turtles,1
+2026-12,Game Over,Teenage Mutant Ninja Turtles Eternal,1
 2026-12,Capsize,Tempest,1
-2026-12,Lotus Petal,Tempest,1
-2026-12,Reanimate,Tempest,1
-2026-12,Brotherhood's End,The Brothers' War,2
-2026-12,Dreams of Steel and Oil,The Brothers' War,1
-2026-12,Blood Moon,The Dark,2
-2026-12,"Bilbo, Thief in the Night",The Hobbit,1
-2026-12,Delighted Halfling,The Lord of the Rings: Tales of Middle-earth,1
-2026-12,Flame of Anor,The Lord of the Rings: Tales of Middle-earth,1
-2026-12,Lórien Revealed,The Lord of the Rings: Tales of Middle-earth,2
-2026-12,Orcish Bowmasters,The Lord of the Rings: Tales of Middle-earth,1
-2026-12,Reprieve,The Lord of the Rings: Tales of Middle-earth,1
-2026-12,The One Ring,The Lord of the Rings: Tales of Middle-earth,2
-2026-12,Troll of Khazad-dûm,The Lord of the Rings: Tales of Middle-earth,1
-2026-12,Deep-Cavern Bat,The Lost Caverns of Ixalan,1
-2026-12,"Inti, Seneschal of the Sun",The Lost Caverns of Ixalan,1
-2026-12,Sentinel of the Nameless City,The Lost Caverns of Ixalan,1
-2026-12,Broadside Bombardiers,The Lost Caverns of Ixalan Commander,1
-2026-12,Soul-Guide Lantern,Theros Beyond Death,1
-2026-12,"Uro, Titan of Nature's Wrath",Theros Beyond Death,1
-2026-12,Brazen Borrower // Petty Theft,Throne of Eldraine,1
-2026-12,"Oko, Thief of Crowns",Throne of Eldraine,1
-2026-12,Once Upon a Time,Throne of Eldraine,1
+2026-12,Intuition,Tempest,1
+2026-12,Lotus Petal,Tempest,8
+2026-12,Reanimate,Tempest,11
+2026-12,Time Warp,Tempest,2
+2026-12,Bitter Reunion,The Brothers' War,1
+2026-12,Brotherhood's End,The Brothers' War,9
+2026-12,Dreams of Steel and Oil,The Brothers' War,3
+2026-12,Haywire Mite,The Brothers' War,3
+2026-12,Portal to Phyrexia,The Brothers' War,1
+2026-12,Blood Moon,The Dark,6
+2026-12,Elves of Deep Shadow,The Dark,3
+2026-12,"Bilbo, Thief in the Night",The Hobbit,7
+2026-12,Giant's Boulder,The Hobbit,3
+2026-12,Most Decrepit Old Bird // Speak Secrets,The Hobbit,1
+2026-12,Riddles in the Dark,The Hobbit,1
+2026-12,"Boromir, Warden of the Tower",The Lord of the Rings: Tales of Middle-earth,1
+2026-12,Delighted Halfling,The Lord of the Rings: Tales of Middle-earth,6
+2026-12,Flame of Anor,The Lord of the Rings: Tales of Middle-earth,5
+2026-12,Generous Ent,The Lord of the Rings: Tales of Middle-earth,2
+2026-12,Lórien Revealed,The Lord of the Rings: Tales of Middle-earth,20
+2026-12,Oliphaunt,The Lord of the Rings: Tales of Middle-earth,3
+2026-12,Orcish Bowmasters,The Lord of the Rings: Tales of Middle-earth,15
+2026-12,Reprieve,The Lord of the Rings: Tales of Middle-earth,9
+2026-12,Sauron's Ransom,The Lord of the Rings: Tales of Middle-earth,1
+2026-12,Stern Scolding,The Lord of the Rings: Tales of Middle-earth,4
+2026-12,The One Ring,The Lord of the Rings: Tales of Middle-earth,7
+2026-12,Troll of Khazad-dûm,The Lord of the Rings: Tales of Middle-earth,10
+2026-12,Bitter Triumph,The Lost Caverns of Ixalan,7
+2026-12,Deep-Cavern Bat,The Lost Caverns of Ixalan,7
+2026-12,Get Lost,The Lost Caverns of Ixalan,2
+2026-12,Helping Hand,The Lost Caverns of Ixalan,1
+2026-12,"Inti, Seneschal of the Sun",The Lost Caverns of Ixalan,5
+2026-12,"Malcolm, Alluring Scoundrel",The Lost Caverns of Ixalan,4
+2026-12,Molten Collapse,The Lost Caverns of Ixalan,4
+2026-12,Preacher of the Schism,The Lost Caverns of Ixalan,3
+2026-12,Sentinel of the Nameless City,The Lost Caverns of Ixalan,2
+2026-12,Spyglass Siren,The Lost Caverns of Ixalan,1
+2026-12,Stalactite Stalker,The Lost Caverns of Ixalan,2
+2026-12,Tishana's Tidebinder,The Lost Caverns of Ixalan,5
+2026-12,Wail of the Forgotten,The Lost Caverns of Ixalan,1
+2026-12,Broadside Bombardiers,The Lost Caverns of Ixalan Commander,6
+2026-12,Cling to Dust,Theros Beyond Death,7
+2026-12,"Kroxa, Titan of Death's Hunger",Theros Beyond Death,2
+2026-12,Shadowspear,Theros Beyond Death,3
+2026-12,Soul-Guide Lantern,Theros Beyond Death,3
+2026-12,Thassa's Oracle,Theros Beyond Death,1
+2026-12,Underworld Breach,Theros Beyond Death,2
+2026-12,"Uro, Titan of Nature's Wrath",Theros Beyond Death,9
+2026-12,Bonecrusher Giant // Stomp,Throne of Eldraine,3
+2026-12,Brazen Borrower // Petty Theft,Throne of Eldraine,7
+2026-12,Drown in the Loch,Throne of Eldraine,6
+2026-12,"Emry, Lurker of the Loch",Throne of Eldraine,1
+2026-12,"Oko, Thief of Crowns",Throne of Eldraine,8
+2026-12,Once Upon a Time,Throne of Eldraine,4
+2026-12,Questing Beast,Throne of Eldraine,2
+2026-12,Robber of the Rich,Throne of Eldraine,1
+2026-12,Specter's Shriek,Throne of Eldraine,1
+2026-12,Stonecoil Serpent,Throne of Eldraine,1
+2026-12,Witching Well,Throne of Eldraine,1
 2026-12,Spider-Punk,Through the Omenpaths,1
-2026-12,Crop Rotation,Urza's Legacy,1
-2026-12,Defense Grid,Urza's Legacy,1
+2026-12,"Spider-Woman, Stunning Savior",Through the Omenpaths,2
+2026-12,Chromatic Star,Time Spiral,1
+2026-12,Search for Tomorrow,Time Spiral,2
+2026-12,Cabal Ritual,Torment,1
+2026-12,"Comet, Stellar Pup",Unfinity,1
+2026-12,Crop Rotation,Urza's Legacy,6
+2026-12,Defense Grid,Urza's Legacy,3
 2026-12,Frantic Search,Urza's Legacy,1
-2026-12,Grim Monolith,Urza's Legacy,1
+2026-12,Grim Monolith,Urza's Legacy,5
 2026-12,Memory Jar,Urza's Legacy,1
-2026-12,Mother of Runes,Urza's Legacy,1
-2026-12,Unearth,Urza's Legacy,1
-2026-12,Back to Basics,Urza's Saga,1
-2026-12,Duress,Urza's Saga,1
+2026-12,Miscalculation,Urza's Legacy,1
+2026-12,Mother of Runes,Urza's Legacy,3
+2026-12,Tinker,Urza's Legacy,1
+2026-12,Unearth,Urza's Legacy,5
+2026-12,Back to Basics,Urza's Saga,5
+2026-12,Duress,Urza's Saga,14
+2026-12,Gamble,Urza's Saga,1
+2026-12,Rain of Filth,Urza's Saga,1
 2026-12,Time Spiral,Urza's Saga,1
-2026-12,Voltaic Key,Urza's Saga,1
+2026-12,Voltaic Key,Urza's Saga,3
+2026-12,City of Solitude,Visions,2
 2026-12,Fireblast,Visions,1
-2026-12,Vampiric Tutor,Visions,1
-2026-12,"Ashiok, Dream Render",War of the Spark,1
-2026-12,Dreadhorde Arcanist,War of the Spark,1
-2026-12,"Teferi, Time Raveler",War of the Spark,2
+2026-12,Squandered Resources,Visions,2
+2026-12,Vampiric Tutor,Visions,9
+2026-12,Vision Charm,Visions,1
+2026-12,"Ashiok, Dream Render",War of the Spark,3
+2026-12,Dreadhorde Arcanist,War of the Spark,4
+2026-12,Neoform,War of the Spark,1
+2026-12,"Teferi, Time Raveler",War of the Spark,12
 2026-12,Biophagus,"Warhammer 40,000 Commander",1
-2026-12,Mawloc,"Warhammer 40,000 Commander",1
+2026-12,Chaos Defiler,"Warhammer 40,000 Commander",1
+2026-12,Mawloc,"Warhammer 40,000 Commander",4
+2026-12,Argivian Find,Weatherlight,1
+2026-12,Mind Stone,Weatherlight,1
 2026-12,Agatha's Soul Cauldron,Wilds of Eldraine,1
+2026-12,Beseech the Mirror,Wilds of Eldraine,2
+2026-12,Candy Trail,Wilds of Eldraine,1
 2026-12,Farsight Ritual,Wilds of Eldraine,1
-2026-12,Stoneforge Mystic,Worldwake,1
-2026-12,Expedition Map,Zendikar,1
-2026-12,Spell Pierce,Zendikar,2
-2026-12,Archon of Emeria,Zendikar Rising,1
-2026-12,Skyclave Apparition,Zendikar Rising,1
+2026-12,Questing Druid // Seek the Beast,Wilds of Eldraine,1
+2026-12,"Syr Ginger, the Meal Ender",Wilds of Eldraine,1
+2026-12,The Huntsman's Redemption,Wilds of Eldraine,2
+2026-12,Explore,Worldwake,2
+2026-12,"Jace, the Mind Sculptor",Worldwake,2
+2026-12,Stoneforge Mystic,Worldwake,3
+2026-12,Expedition Map,Zendikar,5
+2026-12,Spell Pierce,Zendikar,18
+2026-12,Archon of Emeria,Zendikar Rising,3
+2026-12,Bloodchief's Thirst,Zendikar Rising,5
+2026-12,Skyclave Apparition,Zendikar Rising,3

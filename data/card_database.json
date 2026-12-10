@@ -59059,5 +59059,63 @@
     "set_name": "Ice Age",
     "released_at": "1995-06-03",
     "image_url": "https://cards.scryfall.io/normal/front/3/b/3bf0d325-5928-4593-8faa-64ffa414cb48.jpg?1783947488"
+  },
+  "Subcommander T'Pol": {
+    "oracle_id": "e6973668-4ea7-4920-82a5-73abfc1c9fd5",
+    "mana_cost": "{2}{U}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Vulcan Scientist",
+    "color_identity": [
+      "U"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/7/d/7d90016d-c2cb-457b-9d97-c3b9411c46e3.jpg?1793013074"
+  },
+  "Rite of Consumption": {
+    "oracle_id": "327121a1-f193-44c6-a834-802095abec84",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "B"
+    ],
+    "set_name": "Shadowmoor",
+    "released_at": "2008-05-02",
+    "image_url": "https://cards.scryfall.io/normal/front/f/6/f62d999c-c81e-4bea-aefd-0d12251dcdd1.jpg?1783942752"
+  },
+  "Ni'Var Science Academy": {
+    "oracle_id": "45bf09bb-4141-4166-bdae-6dac39e7f316",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "color_identity": [
+      "U"
+    ],
+    "set_name": "Star Trek",
+    "released_at": "2026-11-13",
+    "image_url": "https://cards.scryfall.io/normal/front/a/7/a785dcd0-2df5-4d31-a01a-61fa7a1f1806.jpg?1793273928"
+  },
+  "Machinist's Arsenal": {
+    "oracle_id": "e7fff34e-9b80-4a67-a917-fd9efddb5a1f",
+    "mana_cost": "{4}{W}",
+    "cmc": 5.0,
+    "type_line": "Artifact — Equipment",
+    "color_identity": [
+      "W"
+    ],
+    "set_name": "Final Fantasy",
+    "released_at": "2025-06-13",
+    "image_url": "https://cards.scryfall.io/normal/front/f/f/ff976428-2145-4630-aab1-08870b90b2f0.jpg?1783906647"
+  },
+  "Technodrome": {
+    "oracle_id": "51c0b46c-c379-420a-a4a4-d18724c759aa",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact Creature — Construct",
+    "color_identity": [],
+    "set_name": "Teenage Mutant Ninja Turtles",
+    "released_at": "2026-03-06",
+    "image_url": "https://cards.scryfall.io/normal/front/2/8/287f5ab0-b15b-4507-8a24-585f9a9841ad.jpg?1783904066"
   }
 }
